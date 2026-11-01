@@ -1,0 +1,11 @@
+{
+ "folder": "brazil-toledo-city-law",
+ "host": "sapl.toledo.pr.leg.br",
+ "city": "Toledo",
+ "uf": "PR",
+ "code": "BR-PR-TOLEDO",
+ "slug": "brazil-toledo-city",
+ "tz": "America/Sao_Paulo",
+ "email_domain": "toledo.pr.leg.br",
+ "laws": true
+}
