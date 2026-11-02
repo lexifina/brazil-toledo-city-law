@@ -1,2 +1,12 @@
-36 versions checked, 0 mismatches
-40 versions checked, 0 mismatches
+MISMATCH lei-2023-02606 2023-06-27: matched 391/6168; next source: 'Art2ºFicaoExecutivomunicipalautorizadoaabrirnoorçamentoprogramadoMunicípiodeTole'; unplaced: ['art-0002', 'art-0003', 'art-0004']
+MISMATCH lei-2023-02602 2023-06-15: matched 391/8580; next source: 'Art2ºFicaoExecutivomunicipalautorizadoaabrirnoorçamentoprogramadoMunicípiodeTole'; unplaced: ['art-0002', 'art-0003', 'art-0004']
+MISMATCH lei-2023-02600 2023-06-07: matched 454/7520; next source: 'Art2ºFicaoExecutivomunicipalautorizadoaabrirnoorçamentoprogramadoMunicípiodeTole'; unplaced: ['art-0002', 'art-0003', 'art-0004', 'art-0005']
+MISMATCH lei-2023-02599 2023-06-07: matched 390/4633; next source: 'Art2ºFicaoExecutivomunicipalautorizadoaabrirnoorçamentoprogramadoMunicípiodeTole'; unplaced: ['art-0002', 'art-0003', 'art-0004']
+MISMATCH lei-2023-02598 2023-06-06: matched 5541/18597; next source: 'Art3ºFicamrevogadasporconsolidaçãoasseguintesnormasILeinº89de14demaiode1956IILei'; unplaced: ['art-0003', 'art-0004']
+MISMATCH lei-2023-02591 2023-05-23: matched 390/3985; next source: 'Art2ºFicaoExecutivomunicipalautorizadoaabrirnoorçamentoprogramadoMunicípiodeTole'; unplaced: ['art-0002', 'art-0003', 'art-0004']
+MISMATCH lei-2023-02587 2023-05-18: matched 4354/20349; next source: 'Art5ºParafinsdedelimitaçãodazonabeneficiadapelasobraspúblicasficadeterminadoquea'; unplaced: ['art-0005', 'art-0006', 'art-0007', 'art-0008', 'art-0009']
+MISMATCH lei-2023-02585 2023-05-17: matched 390/10292; next source: 'Art2ºFicaoExecutivomunicipalautorizadoaabrirnoorçamentoprogramadoMunicípiodeTole'; unplaced: ['art-0002', 'art-0003', 'art-0005']
+MISMATCH lei-2023-02577 2023-04-19: matched 413/12715; next source: 'Art2ºFicaoExecutivomunicipalautorizadoaabrirnoorçamentoprogramadoMunicípiodeTole'; unplaced: ['art-0002', 'art-0003', 'art-0004']
+MISMATCH lei-2023-02569 2023-04-04: matched 408/14998; next source: 'Art2ºFicaoExecutivomunicipalautorizadoaabrirnoorçamentoprogramadoMunicípiodeTole'; unplaced: ['art-0002', 'art-0003', 'art-0004']
+MISMATCH lei-2023-02563 2023-03-22: matched 391/9436; next source: 'Art2ºFicaoExecutivomunicipalautorizadoaabrirnoorçamentoprogramadoMunicípiodeTole'; unplaced: ['art-0002', 'art-0003', 'art-0004']
+50 versions checked, 11 mismatches
