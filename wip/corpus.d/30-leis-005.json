@@ -1,0 +1,1886 @@
+{
+ "country": {
+  "code": "BR-PR-TOLEDO",
+  "name": "Toledo",
+  "slug": "brazil-toledo-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Toledo (SAPL)",
+   "email": "sapl@toledo.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Toledo, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.toledo.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Toledo, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.toledo.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Toledo, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.toledo.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "30 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2022-02507": {
+   "label": "Lei nº 2.507, de 25 de outubro de 2022",
+   "title": "Altera a legislação que procede à desafetação e autoriza a alienação de imóveis integrantes do patrimônio público municipal e que autoriza o Executivo municipal a firmar convênios e a conceder incentivos fiscais visando à implementação de metas da política de habitação popular.",
+   "kind": "law",
+   "enacted": "2022-10-25",
+   "published": "2022-10-27",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2352",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02506": {
+   "label": "Lei nº 2.506, de 25 de outubro de 2022",
+   "title": "Procede à desafetação e autoriza a doação de imóvel integrante do patrimônio público municipal à Companhia de Habitação do Paraná (COHAPAR) e autoriza o Executivo municipal a conceder incentivos fiscais, visando à implementação de metas da política de habitação popular.",
+   "kind": "law",
+   "enacted": "2022-10-25",
+   "published": "2022-10-27",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2351",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02505": {
+   "label": "Lei nº 2.505, de 25 de outubro de 2022",
+   "title": "Autoriza o Executivo municipal a custear despesas para a realização do evento INOVAMEAT Toledo 2023 - Inovação na Produção de Proteína Animal, na cidade de Toledo.",
+   "kind": "law",
+   "enacted": "2022-10-25",
+   "published": "2022-10-27",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2350",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02503": {
+   "label": "Lei nº 2.503, de 22 de outubro de 2022",
+   "title": "Institui o Dia Municipal dos Capoeiristas.",
+   "kind": "law",
+   "enacted": "2022-10-22",
+   "published": "2022-10-24",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2348",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02502": {
+   "label": "Lei nº 2.502, de 18 de outubro de 2022",
+   "title": "Altera a legislação que dispõe sobre o Estatuto dos Servidores Públicos Municipais de Toledo.",
+   "kind": "law",
+   "enacted": "2022-10-18",
+   "published": "2022-10-19",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2347",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02500": {
+   "label": "Lei nº 2.500, de 11 de outubro de 2022",
+   "title": "Altera a legislação que dispõe sobre o Plano de Cargos e Vencimentos para os servidores públicos municipais de Toledo.",
+   "kind": "law",
+   "enacted": "2022-10-11",
+   "published": "2022-10-13",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2345",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02495": {
+   "label": "Lei nº 2.495, de 27 de setembro de 2022",
+   "title": "Estabelece as metas e prioridades da administração municipal para o exercício de 2023, além de orientações à elaboração do Orçamento-Programa do Município de Toledo, para o exercício de 2023.",
+   "kind": "law",
+   "enacted": "2022-09-27",
+   "published": "2022-09-28",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2340",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02494": {
+   "label": "Lei nº 2.494, de 19 de setembro de 2022",
+   "title": "Altera a legislação que institui o \"Programa Prata da Casa\" no Município de Toledo.",
+   "kind": "law",
+   "enacted": "2022-09-19",
+   "published": "2022-09-20",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2339",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02490": {
+   "label": "Lei nº 2.490, de 12 de setembro de 2022",
+   "title": "Declara de utilidade pública municipal a Associação de Pilotos de Kart de Toledo - APIKARTT.",
+   "kind": "law",
+   "enacted": "2022-09-12",
+   "published": "2022-09-13",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2333",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02486": {
+   "label": "Lei nº 2.486, de 6 de setembro de 2022",
+   "title": "Altera a legislação que estabelece normas para as eleições de diretores de escolas e de Centros Municipais de Educação Infantil (CMEIs) da rede pública municipal de ensino de Toledo.",
+   "kind": "law",
+   "enacted": "2022-09-06",
+   "published": "2022-09-06",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2327",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02485": {
+   "label": "Lei nº 2.485, de 5 de setembro de 2022",
+   "title": "Altera a legislação que dispõe sobre o Plano de Cargos, Carreiras e Remuneração para os profissionais do quadro do magistério público municipal de Toledo.",
+   "kind": "law",
+   "enacted": "2022-09-05",
+   "published": "2022-09-06",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2326",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02484": {
+   "label": "Lei nº 2.484, de 31 de agosto de 2022",
+   "title": "Dispõe sobre a obrigatoriedade de consulta à Agência do Trabalhador de Toledo pelas empresas concessionárias, permissionárias e terceirizadas de serviços públicos do Município de Toledo.",
+   "kind": "law",
+   "enacted": "2022-08-31",
+   "published": "2022-09-01",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2324",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02483": {
+   "label": "Lei nº 2.483, de 31 de agosto de 2022",
+   "title": "Altera o Código de Posturas do Município de Toledo.",
+   "kind": "law",
+   "enacted": "2022-08-31",
+   "published": "2022-09-01",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2323",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02482": {
+   "label": "Lei nº 2.482, de 31 de agosto de 2022",
+   "title": "Altera a legislação que dispõe sobre o Conselho Municipal de Política Cultural de Toledo (CMPC).",
+   "kind": "law",
+   "enacted": "2022-08-31",
+   "published": "2022-09-01",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2322",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02480": {
+   "label": "Lei nº 2.480, de 23 de agosto de 2022",
+   "title": "Autoriza o Executivo municipal a abrir crédito adicional suplementar no orçamento-programa do Município de Toledo, para o exercício de 2022.",
+   "kind": "law",
+   "enacted": "2022-08-23",
+   "published": "2022-08-24",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2320",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02479": {
+   "label": "Lei nº 2.479, de 16 de agosto de 2022",
+   "title": "Altera a legislação que dispõe sobre o Código de Obras e Edificações do Município de Toledo.",
+   "kind": "law",
+   "enacted": "2022-08-16",
+   "published": "2022-08-17",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2316",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02477": {
+   "label": "Lei nº 2.477, de 16 de agosto de 2022",
+   "title": "Autoriza o Executivo municipal a abrir crédito adicional suplementar no orçamento-programa do Município de Toledo, para o exercício de 2022.",
+   "kind": "law",
+   "enacted": "2022-08-16",
+   "published": "2022-08-17",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2314",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02476": {
+   "label": "Lei nº 2.476, de 10 de agosto de 2022",
+   "title": "Altera o Plano de Amortização do déficit atuarial do Fundo de Aposentadorias e Pensões dos Servidores Públicos Municipais de Toledo (FAPES), que integra a legislação que dispõe sobre o regime próprio de previdência dos servidores públicos do Município de Toledo.",
+   "kind": "law",
+   "enacted": "2022-08-10",
+   "published": "2022-08-10",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2312",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02474": {
+   "label": "Lei nº 2.474, de 2 de agosto de 2022",
+   "title": "Altera a legislação que dispõe sobre a implementação do Programa Municipal de Combate e Prevenção à Dengue.",
+   "kind": "law",
+   "enacted": "2022-08-02",
+   "published": "2022-08-03",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2310",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02473": {
+   "label": "Lei nº 2.473, de 2 de agosto de 2022",
+   "title": "Procede à desafetação e autoriza a transferência aos respectivos possuidores, a justo título, de imóveis destinados pelo Município de Toledo à implementação de metas da política de habitação popular.",
+   "kind": "law",
+   "enacted": "2022-08-02",
+   "published": "2022-08-03",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2309",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02471": {
+   "label": "Lei nº 2.471, de 2 de agosto de 2022",
+   "title": "Autoriza o Executivo municipal a abrir créditos adicionais suplementar e especial no orçamento-programa do Município de Toledo, para o exercício de 2022.",
+   "kind": "law",
+   "enacted": "2022-08-02",
+   "published": "2022-08-03",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2307",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02470": {
+   "label": "Lei nº 2.470, de 1 de agosto de 2022",
+   "title": "Institui o Programa \"Adote um Espaço Público\" no âmbito do Município de Toledo.",
+   "kind": "law",
+   "enacted": "2022-08-01",
+   "published": "2022-08-02",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2306",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02469": {
+   "label": "Lei nº 2.469, de 25 de julho de 2022",
+   "title": "Institui o Programa \"Toledoé+Comunidade!\", visando à concessão de apoio à execução de reformas e melhorias em centros comunitários.",
+   "kind": "law",
+   "enacted": "2022-07-25",
+   "published": "2022-07-26",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2305",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02465": {
+   "label": "Lei nº 2.465, de 12 de julho de 2022",
+   "title": "Institui o \"Programa Prata da Casa\" no Município de Toledo.",
+   "kind": "law",
+   "enacted": "2022-07-12",
+   "published": "2022-07-12",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2301",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02464": {
+   "label": "Lei nº 2.464, de 11 de julho de 2022",
+   "title": "Declara de utilidade pública municipal o Rotary Club Toledo Pioneiro.",
+   "kind": "law",
+   "enacted": "2022-07-11",
+   "published": "2022-07-12",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2300",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02463": {
+   "label": "Lei nº 2.463, de 11 de julho de 2022",
+   "title": "Institui o Dia Municipal dos Colecionadores, Atiradores e Caçadores (CACs).",
+   "kind": "law",
+   "enacted": "2022-07-11",
+   "published": "2022-07-12",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2299",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02462": {
+   "label": "Lei nº 2.462, de 8 de julho de 2022",
+   "title": "Altera a legislação que dispõe sobre a criação dos empregos públicos de Agente Comunitário de Saúde e de Agente de Combate às Endemias no Município de Toledo.",
+   "kind": "law",
+   "enacted": "2022-07-08",
+   "published": "2022-07-11",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2297",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02461": {
+   "label": "Lei nº 2.461, de 5 de julho de 2022",
+   "title": "Concede o Título de Cidadão Honorário do Município de Toledo a Otacílio Ananias Moreno.",
+   "kind": "law",
+   "enacted": "2022-07-05",
+   "published": "2022-07-06",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2296",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02460": {
+   "label": "Lei nº 2.460, de 5 de julho de 2022",
+   "title": "Autoriza o Município de Toledo a repassar, através do Fundo Municipal dos Direitos da Criança e do Adolescente, recursos financeiros a Organizações da Sociedade Civil, sem fins lucrativos, que atendem crianças e adolescentes no Município de Toledo.",
+   "kind": "law",
+   "enacted": "2022-07-05",
+   "published": "2022-07-06",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2295",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02459": {
+   "label": "Lei nº 2.459, de 4 de julho de 2022",
+   "title": "Autoriza o Poder Executivo a instituir o Programa Agente Mirim no Município de Toledo.",
+   "kind": "law",
+   "enacted": "2022-07-04",
+   "published": "2022-07-04",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2293",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2022-02507",
+   "short": "Lei 2507/2022",
+   "title": "Lei nº 2.507, de 25 de outubro de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2352",
+   "first_law": "lei-2022-02507",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-27",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2352/lei_g_2.507.2022.pdf",
+     "sha256": "fe51e2ea5356b2a74b54aa1d69dce44eea4122a99e7452794d9d41d5bf4c07fc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.507, de 25 de outubro de 2022 Altera a legislação que procede à desafetação e autoriza a alienação de imóveis integrantes do patrimônio público municipal e que autoriza o Executivo municipal a firmar convênios e a conceder incentivos fiscais visando à implementação de metas da política de habitação popular.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei altera a legislação que procede à desafetação e autoriza a alienação de imóveis integrantes do patrimônio público municipal e que autoriza o Executivo municipal a firmar convênios e a conceder incentivos fiscais visando à implementação de metas da política de habitação popular.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A Lei \"R\" nº 104, de 9 de dezembro de 2021, passa a vigorar com as seguintes alterações:\n\"Art. 2º - ...\nI - ...\na) lote urbano nº 09 da quadra nº 02, com área de 191,25m² (cento e noventa\nb) lote urbano nº 18 da quadra nº 02, com área de 191,25m² (cento e noventa\nc) lote urbano nº 27 da quadra nº 02, com área de 191,25m² (cento e noventa\nd) lote urbano nº 36 da quadra nº 02, com área de 191,25m² (cento e noventa\ne) lote urbano nº 45 da quadra nº 02, com área de 191,25m² (cento e noventa\nf) lote urbano nº 54 da quadra nº 02, com área de 191,25m² (cento e noventa\ng) lote urbano nº 63 da quadra nº 02, com área de 191,25m² (cento e noventa\nh) lote urbano nº 72 da quadra nº 02, com área de 191,25m² (cento e noventa\ni) lote urbano nº 81 da quadra nº 02, com área de 191,25m² (cento e noventa\nj) lote urbano nº 90 da quadra nº 02, com área de 191,25m² (cento e noventa\nk) lote urbano nº 121 da quadra nº 02, com área de 212,50m² (duzentos e doze metros e cinquenta decímetros quadrados), Matrícula nº 63.805 do 1º Serviço de Registro de Imóveis da Comarca de Toledo;\nl) lote urbano nº 152 da quadra nº 02, com área de 212,50m² (duzentos e doze metros e cinquenta decímetros quadrados), Matrícula nº 63.806 do 1º Serviço de Registro de Imóveis da Comarca de Toledo;\nm) lote urbano nº 161 da quadra nº 02, com área de 191,25m² (cento e noventa\nn) lote urbano nº 170 da quadra nº 02, com área de 191,25m² (cento e noventa\no) lote urbano nº 179 da quadra nº 02, com área de 191,25m² (cento e noventa\np) lote urbano nº 187 da quadra nº 02, com área de 191,25m² (cento e noventa\nq) lote urbano nº 196 da quadra nº 02, com área de 191,25m² (cento e noventa\nr) lote urbano nº 205 da quadra nº 02, com área de 191,25m² (cento e noventa\ns) lote urbano nº 214 da quadra nº 02, com área de 191,25m² (cento e noventa\nt) lote urbano nº 223 da quadra nº 02, com área de 191,25m² (cento e noventa\nu) lote urbano nº 232 da quadra nº 02, com área de 191,25m² (cento e noventa\nv) lote urbano nº 262 da quadra nº 02, com área de 191,25m² (cento e noventa\nw) lote urbano nº 121 da quadra nº 89, com área de 212,50m² (duzentos e doze metros e cinquenta decímetros quadrados), Matrícula nº 63.874 do 1º Serviço de Registro de Imóveis da Comarca de Toledo;\nx) lote urbano nº 90 da quadra nº 89, com área de 191,25m² (cento e noventa\ny) lote urbano nº 81 da quadra nº 89, com área de 191,25m² (cento e noventa\nz) lote urbano nº 72 da quadra nº 89, com área de 191,25m² (cento e noventa aa) lote urbano nº 63 da quadra nº 89, com área de 191,25m² (cento e noventa ab) lote urbano nº 54 da quadra nº 89, com área de 191,25m² (cento e noventa ac) lote urbano nº 45 da quadra nº 89, com área de 191,25m² (cento e noventa de Registro de Imóveis da Comarca de Toledo; e ad) lote urbano nº 36 da quadra nº 89, com área de 191,25m² (cento e noventa ...\nII - ...\n...\no) lote urbano nº 305 da quadra nº 29, com área de 204,60m² (duzentos e quatro metros e sessenta decímetros quadrados), Matrícula nº 63.270 do 1º Serviço de Registro de Imóveis da Comarca de Toledo;\n...\nr) lote urbano nº 295 da quadra nº 29, com área de 204,60m² (duzentos e quatro metros e sessenta decímetros quadrados), Matrícula nº 63.271 do 1º Serviço de Registro de Imóveis da Comarca de Toledo;\ns) lote urbano nº 285 da quadra nº 29, com área de 204,60m² (duzentos e quatro metros e sessenta decímetros quadrados), Matrícula nº 63.272 do 1º Serviço de Registro de Imóveis da Comarca de Toledo;\nt) lote urbano nº 255 da quadra nº 29, com área de 240,00m² (duzentos e quarenta metros quadrados), Matrícula nº 63.273 do 1º Serviço de Registro de Imóveis da Comarca de Toledo;\nu) lote urbano nº 247 da quadra nº 29, com área de 240,00m² (duzentos e quarenta metros quadrados), Matrícula nº 63.274 do 1º Serviço de Registro de Imóveis da Comarca de Toledo;\nv) lote urbano nº 239 da quadra nº 29, com área de 240,00m² (duzentos e quarenta metros quadrados), Matrícula nº 63.275 do 1º Serviço de Registro de Imóveis da Comarca de Toledo;\nw) lote urbano nº 231 da quadra nº 29, com área de 240,00m² (duzentos e quarenta metros quadrados), Matrícula nº 63.276 do 1º Serviço de Registro de Imóveis da Comarca de Toledo;\nx) lote urbano nº 223 da quadra nº 29, com área de 240,00m² (duzentos e quarenta metros quadrados), Matrícula nº 63.277 do 1º Serviço de Registro de Imóveis da Comarca de Toledo;\ny) lote urbano nº 214 da quadra nº 29, com área de 240,00m² (duzentos e quarenta metros quadrados), Matrícula nº 63.278 do 1º Serviço de Registro de Imóveis da Comarca de Toledo;\nz) lote urbano nº 206 da quadra nº 29, com área de 240,00m² (duzentos e quarenta metros quadrados), Matrícula nº 63.279 do 1º Serviço de Registro de Imóveis da Comarca de Toledo;\naa) lote urbano nº 198 da quadra nº 29, com área de 240,00m² (duzentos e quarenta metros quadrados), Matrícula nº 63.280 do 1º Serviço de Registro de Imóveis da Comarca de Toledo;\nab) lote urbano nº 190 da quadra nº 29, com área de 200,00m² (duzentos metros quadrados), Matrícula nº 63.281 do 1º Serviço de Registro de Imóveis da Comarca de Toledo;\nac) lote urbano nº 160 da quadra nº 29, com área de 200,00m² (duzentos metros quadrados), Matrícula nº 63.282 do 1º Serviço de Registro de Imóveis da Comarca de Toledo; e ad) lote urbano nº 150 da quadra nº 29, com área de 200,00m² (duzentos metros quadrados), Matrícula nº 63.283 do 1º Serviço de Registro de Imóveis da Comarca de Toledo.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Ficam revogadas as alíneas \"ae\", \"af\", \"ag\", \"ah\" e \"ai\" do inciso I do artigo 2º da Lei \"R\" nº 104, de 9 de dezembro de 2021.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 25 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.507, de 25 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02506",
+   "short": "Lei 2506/2022",
+   "title": "Lei nº 2.506, de 25 de outubro de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2351",
+   "first_law": "lei-2022-02506",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-27",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2351/lei_g_2.506.2022.pdf",
+     "sha256": "1396a172e59ae0a4766a969578b3fe7cdc50a555ed13624ed7e3295594f15976",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.506, de 25 de outubro de 2022 Procede à desafetação e autoriza a doação de imóvel integrante do patrimônio público municipal à Companhia de Habitação do Paraná (COHAPAR) e autoriza o Executivo municipal a conceder incentivos fiscais, visando à implementação de metas da política de habitação popular.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei procede à desafetação e autoriza a doação de imóvel integrante do patrimônio público municipal à Companhia de Habitação do Paraná (COHAPAR) e autoriza o Executivo municipal a conceder incentivos fiscais, visando à implementação de metas da política de habitação popular.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica desafetado de bem de uso especial para bem de uso dominical o lote urbano nº 683, com área de 9.000,00m² (nove mil metros quadrados), da quadra nº 200, da Subdivisão da Chácara nº 01, oriunda do lote rural nº 36-A, do 3º Perímetro da Fazenda Britânia, localizado neste Município de Toledo, integrante do patrimônio público municipal, Matrícula nº 78.804 do 1º Serviço de Registro de Imóveis desta Comarca, possuindo as seguintes confrontações:\nI - ao Norte, com o lote urbano nº 682, na extensão de 85,00 metros, com o azimute de 90º04'51\";\nII - a Leste, com a Rua Claudio Areco, na extensão de 105,882 metros, com o azimute de 180º01'07\";\nIII - ao Sul, com os lotes urbanos nºs 01 a 06 e 231, da quadra nº 628, na extensão de 85,00 metros, com o azimute de 270º04'51\"; e\nIV - a Oeste, com o lote urbano nº 682, na extensão de 105,882 metros, com o azimute de 00º01'07\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Fica, também, o Município de Toledo autorizado a proceder à doação do imóvel de que trata o artigo 2º desta Lei à Companhia de Habitação do Paraná (COHAPAR).\nParágrafo único - Caberá à donatária, a título de encargo, implantar no imóvel a ela doado por esta Lei empreendimento habitacional de interesse social no âmbito do Programa \"Viver Mais Paraná\" ou de outro programa habitacional desenvolvido pelos governos federal e/ou estadual, mediante a construção das respectivas unidades habitacionais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A doação do imóvel de que trata esta Lei será revogada, com a consequente reversão ao patrimônio público municipal, sem qualquer indenização à donatária, inclusive por benfeitorias e investimentos nele realizados, nos seguintes casos:\nI - se a donatária deixar de atender a finalidade estabelecida no parágrafo único do artigo 3º;\nII - se a construção das unidades habitacionais não for iniciada em 24 (vinte e quatro) meses; ou\nIII - se não for concluído o empreendimento habitacional em até 48 (quarenta e oito meses).\nParágrafo único - Os prazos referidos nos incisos II e III do caput deste artigo serão contados do registro da doação autorizada por esta Lei na respectiva matrícula imobiliária.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Fica o Executivo municipal autorizado a firmar convênios com a Companhia de Habitação do Paraná - COHAPAR e/ou com as empresas por ela contratadas ou conveniadas, para viabilizar a construção de unidades habitacionais de interesse social no imóvel especificado no artigo 2º desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Para viabilizar a implementação das políticas de habitação popular na forma prevista nesta Lei, fica o Município de Toledo autorizado a conceder à Companhia de Habitação do Paraná - COHAPAR e/ou às empresas por ela contratadas ou conveniadas, a isenção dos seguintes tributos:\nI - do Imposto Predial e Territorial Urbano (IPTU) incidente sobre a área descrita no artigo 2º desta Lei, destinada à implantação de Programa Habitacional de Interesse Social, ainda que posteriormente parcelada, até que ocorra a construção e comercialização das unidades habitacionais;\nII - do Imposto Sobre Serviços (ISS) incidente sobre as operações relativas à construção de unidades habitacionais e obras de infraestrutura na área; e\nIII - da Taxa de Licença de \"Habite-se\" relativa às unidades habitacionais vinculadas ao Programa Habitacional de Interesse Social.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Fica autorizada a Companhia de Habitação do Paraná - COHAPAR a efetuar a seleção de empresa(s) do ramo da construção civil, observando-se a legislação aplicável, para fins de execução do empreendimento habitacional de interesse social, no âmbito de programas desenvolvidos pelos Governos Federal e/ou Estadual, no imóvel especificado no artigo 2º desta Lei.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Fica, ainda, o Município de Toledo responsável pela execução da infraestrutura não incidente nos custos do empreendimento a ser implementado na área descrita no artigo 2º.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 25 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.506, de 25 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02505",
+   "short": "Lei 2505/2022",
+   "title": "Lei nº 2.505, de 25 de outubro de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2350",
+   "first_law": "lei-2022-02505",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-27",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2350/lei_g_2.505.2022.pdf",
+     "sha256": "c89a83f1e72ab25e02d5796de5356ba97a29fc10d340bde060d1e00af7c20782",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.505, de 25 de outubro de 2022 Autoriza o Executivo municipal a custear despesas para a realização do evento INOVAMEAT Toledo 2023 - Inovação na Produção de Proteína Animal, na cidade de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei autoriza o Executivo municipal a custear despesas para a realização do evento INOVAMEAT Toledo 2023 - Inovação na Produção de Proteína Animal, na cidade de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Executivo municipal autorizado a custear despesas no valor de até R$ 1.000.000,00 (um milhão de reais) para a realização do evento INOVAMEAT Toledo 2023 - Inovação na Produção de Proteína Animal, no ano de 2023, na cidade de Toledo, por iniciativa da Associação Comercial e Empresarial de Toledo (ACIT) e do Sindicato Rural de Toledo.\nParágrafo único - O valor referido no caput deste artigo destinar-se-á ao custeio de despesas com estrutura e cenografia, comunicação visual, experiência imersiva na realidade virtual e/ou aumentada, tradutor, equipamentos de áudio e vídeo, gerador de energia, coffee breaks e refeições, conectividade no evento, segurança, atendimento médico e brigadista e palestrantes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 25 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.505, de 25 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02503",
+   "short": "Lei 2503/2022",
+   "title": "Lei nº 2.503, de 22 de outubro de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2348",
+   "first_law": "lei-2022-02503",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-24",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2348/lei_g_2.503.2022.pdf",
+     "sha256": "333d17efc92b2b9bb9391260b5dc9a21d5292cad19c8e5407056f58127825ac5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.503, de 22 de outubro de 2022 Institui o Dia Municipal dos Capoeiristas.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei institui o Dia Municipal dos Capoeiristas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica instituído o Dia Municipal dos Capoeiristas, a ser comemorado, anualmente, em 3 de agosto.\nParágrafo único - Na data comemorativa poderão ser realizados seminários, aulas, palestras e rodas de capoeira promovidos por equipes, associações, grupos e academias que ministram esse esporte.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 22 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.503, de 22 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02502",
+   "short": "Lei 2502/2022",
+   "title": "Lei nº 2.502, de 18 de outubro de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2347",
+   "first_law": "lei-2022-02502",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-19",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2347/lei_g_2.502.2022.pdf",
+     "sha256": "90693665d2cff730462ffa26ee0d9e61ac807123657c64f80fa0dd028b846a02",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.502, de 18 de outubro de 2022 Altera a legislação que dispõe sobre o Estatuto dos Servidores Públicos Municipais de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Esta Lei altera a legislação que dispõe sobre o Estatuto dos Servidores Públicos Municipais de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° - A Lei n° 1.822, de 5 de maio de 1999, com as modificações posteriormente procedidas, passa a vigorar com as seguintes alterações:\n\"Art. 82-H - Ao servidor efetivo designado para atuar em Comissão de Processo Administrativo Disciplinar (CPAD) será concedida gratificação, paga em parcela única no mês da conclusão de seus trabalhos, calculada nos seguintes percentuais:\nI - 120% (cento e vinte por cento), para o presidente;\nII - 100% (cem por cento), para o secretário; e\nIII - 100% (cem por cento), para o membro auxiliar.\n§ 1º - A base de cálculo da gratificação de que trata o caput deste artigo é o valor:\nI - no Poder Executivo, da Referência \"A\" do Padrão 3 da Tabela A-1 da Lei n° 1.821/1999 ou sucedâneo; e\nII - no Poder Legislativo, da Referência \"NFM-I-A\" do Anexo II da Lei n° 1.964/2007 ou sucedânea.\n...\n§ 8º - O servidor designado para ser membro de determinada CPAD que incidir em algum dos incisos do § 7º manifestará seu impedimento, devendo, então, ser substituído.\n...\n"
+      },
+      "art-0149": {
+       "label": "Art. 149",
+       "kind": "article",
+       "text": "Art. 149 - O processo disciplinar será conduzido por comissão de sindicância ou de inquérito administrativo composta por, pelo menos, três servidores estáveis, com formação em nível superior, que não estejam nomeados em cargos comissionados.\n...\n§ 3º - Os membros da CPAD serão designados pela autoridade competente, mediante sorteio dentre os servidores inscritos na forma do § 5º do artigo 82-H desta Lei e que atendam os requisitos estabelecidos no caput deste artigo, com a indicação do respectivo presidente.\n§ 4º - O servidor designado para integrar CPAD somente poderá participar de sorteio para nova comissão após todos os demais inscritos e habilitados já terem sido sorteados e desempenhado a função.\n...\"\nArt. 3° - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 18 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.502, de 18 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02500",
+   "short": "Lei 2500/2022",
+   "title": "Lei nº 2.500, de 11 de outubro de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2345",
+   "first_law": "lei-2022-02500",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-13",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2345/lei_g_2.500.2022.pdf",
+     "sha256": "49a7591548c1e1aea4f87a573433fcc3c9c18fede4d637da6363bd506f5571e8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.500, de 11 de outubro de 2022 Altera a legislação que dispõe sobre o Plano de Cargos e Vencimentos para os servidores públicos municipais de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei altera a legislação que dispõe sobre o Plano de Cargos e Vencimentos para os servidores públicos municipais de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Anexo II - Quadro de Pessoal de Provimento Efetivo, de acordo com os Grupos Ocupacionais, Classes, Escolaridade/Habilitação e Número de Cargos, que integra a Lei nº 1.821, de 27 de abril de 1999, com as alterações posteriormente efetuadas, passa a vigorar com as modificações constantes do que acompanha esta Lei.\nParágrafo único - As alterações procedidas no Anexo a que se refere o caput deste artigo implicam a criação dos seguintes cargos de provimento efetivo:\nI - no Grupo Ocupacional B-3:\na) de mais 1 (um) de Técnico em Instrumentos - Violão (I, II e III); e\nb) de mais 3 (três) de Instrutor de Artes Circenses (I, II e III); e\nII - no Grupo Ocupacional B-5:\na) de mais 30 (trinta) de Técnico em Enfermagem (I, II e III);\nb) de mais 5 (cinco) de Técnico em Higiene Dental (I, II e III);\nc) de mais 25 (vinte e cinco) de Enfermeiro (I, II e III);\nd) de mais 5 (cinco) de Fisioterapeuta (I, II e III);\ne) de mais 6 (seis) de Fonoaudiólogo (I, II e III);\nf) de mais 5 (cinco) de Médico T4 - Pediatra (I, II e III);\ng) de mais 5 (cinco) de Odontólogo ESF/ESB (I, II e III);\nh) de mais 10 (dez) de Enfermeiro T8-ESF (I, II e III); e\ni) de mais 3 (três) de Odontólogo T4 (I, II e III).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 11 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.500, de 11 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02495",
+   "short": "Lei 2495/2022",
+   "title": "Lei nº 2.495, de 27 de setembro de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2340",
+   "first_law": "lei-2022-02495",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-28",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2340/lei_g_2.495.2022.pdf",
+     "sha256": "8c20109bef0513caa19eef919af37cd6e795b7417cb35d4c8b583bf2a255a1e3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.495, de 27 de setembro de 2022 Estabelece as metas e prioridades da administração municipal para o exercício de 2023, além de orientações à elaboração do Orçamento-Programa do Município de Toledo, para o exercício de 2023.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DIRETRIZES GERAIS\nArt. 1º - Esta Lei estabelece as metas e prioridades da administração municipal para o exercício de 2023, além de orientações à elaboração do Orçamento-Programa do Município de Toledo, para o exercício de 2023.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Ficam estabelecidas, em cumprimento ao disposto no § 2º do artigo 165 da Constituição Federal e em conformidade com os preceitos da Lei Complementar nº 101, de 4 de maio de 2000, as diretrizes orçamentárias do Município de Toledo para 2023, compreendendo:\nI - as prioridades e metas da administração pública municipal;\nII - a estrutura e organização dos orçamentos;\nIII - as diretrizes gerais para a elaboração dos orçamentos do Município;\nIV - as diretrizes gerais para a execução dos orçamentos;\nV - as disposições sobre as alterações na legislação tributária;\nVI - as disposições relativas às despesas do Município com pessoal, encargos sociais e serviços com terceiros;\nVII - o Anexo de Metas Fiscais;\nVIII - o Anexo de Riscos Fiscais; e\nIX - as disposições gerais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DAS PRIORIDADES DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL\nArt. 3º - O Município de Toledo executará, no exercício de 2023, as ações constantes no Anexo de Metas e Prioridades, que passa a fazer parte integrante desta Lei, tendo como prioridades:\nI - assegurar os direitos fundamentais da população, com foco na promoção integral dos direitos humanos;\nII - a participação da sociedade na administração e gestão pública, com transparência e controle social, por meio de diálogo permanente com servidores, cidadãos em fóruns, conselhos e conferências setoriais, sindicatos, associações, entidades e organizações não-governamentais;\nIII - o desenvolvimento econômico com sustentabilidade socioambiental planejado, integrado e implementado por meio de políticas públicas estruturantes;\nIV - a melhoria da qualidade do ensino com a conclusão da construção da unidade escolar no Jardim Porto Alegre;\nV - a continuidade do processo de urbanização das vias urbanas da cidade e da sede dos distritos e comunidades;\nVI - a colocação em pleno funcionamento do Hospital Regional de Toledo;\nVII - o atendimento das situações emergenciais dos serviços de saúde, mediante a manutenção do Serviço de Atendimento Móvel de Urgência (SAMU); e\nVIII - o desenvolvimento do interior do Município, com a continuidade do programa de pavimentação e manutenção das estradas rurais para melhor escoamento da produção e melhoria das condições de tráfego nas vias rurais.\n§ 1º - A alocação de recursos na lei orçamentária para 2023 manterá compatibilidade com as ações estabelecidas no Anexo de Metas e Prioridades, desta Lei.\n§ 2º - As ações do Anexo de Metas e Prioridades serão correlacionadas aos projetos, atividades e operações especiais inclusos na lei orçamentária para 2023.\n§ 3º - Para que as ações possam manter compatibilidade com a lei orçamentária e com a execução orçamentária do exercício de 2023, fica o Executivo municipal autorizado a:\nI - adequar a projeção das receitas e despesas constantes nos Demonstrativos I e III e nos Anexos I, II e III, desta Lei;\nII - adequar os valores das ações contidas no Anexo de Metas e Prioridades, conforme a lei orçamentária anual e as alterações orçamentárias procedidas durante o exercício de 2023; e\nIII - incluir e adequar as metas das ações conforme a elaboração e execução do orçamento de 2023.\n§ 4º - Os valores das ações e das metas contidas no Anexo de Metas e Prioridades passam a vigorar conforme as adequações e inclusões procedidas nos termos dos incisos do § 3º deste artigo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA ESTRUTURA E ORGANIZAÇÃO DOS ORÇAMENTOS\nArt. 4º - Para efeito desta Lei, entende-se por:\nI - Programa de Trabalho, o instrumento de organização da ação governamental, visando à concretização dos objetivos pretendidos, sendo mensurado por indicadores estabelecidos no Plano Plurianual;\nII - Atividade, um instrumento de programação para alcançar o objetivo de um programa, envolvendo um conjunto de operações que se realizam de modo contínuo e permanente, das quais resulta um produto necessário à manutenção da ação de governo;\nIII - Projeto, um instrumento de programação para alcançar o objetivo de um programa envolvendo um conjunto de operações, limitadas no tempo, das quais resulta um produto que concorre para a expansão ou aperfeiçoamento da ação de governo; e\nIV - Operação Especial, despesas que não contribuem para a manutenção das ações de governo das quais não resulta um produto, e não geram contraprestação direta sob a forma de bens ou serviços.\n§ 1º - Cada programa de trabalho identificará as ações necessárias para atingir os seus objetivos, sob a forma de atividades, projetos e operações especiais, especificando os valores, as metas e as unidades orçamentárias responsáveis pela realização da ação.\n§ 2º - As atividades e projetos serão dispostos de modo a especificar a localização física integral ou parcial dos programas de governo.\n§ 3º - Cada atividade, projeto e operação especial identificarão função, subfunção e programas aos quais se vinculam.\n§ 4º - As categorias de programação de que trata esta Lei serão incluídas no orçamento através de programas de trabalho, sendo identificados através da classificação funcional programática (função, subfunção, programa, projeto/atividade) e das categorias econômicas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - O orçamento fiscal, incluídos os de autarquias, fundações e fundos com contabilidade descentralizada, discriminará a despesa em conformidade com a Lei Federal nº 4.320/1964, a Portaria MOG nº 42/1999, a Portaria Interministerial STN/SOF nº 163/2001 e Instruções do Tribunal de Contas do Estado do Paraná, pertinentes à matéria, obedecendo a seguinte estrutura:\nI - Classificação Institucional, cuja finalidade principal é evidenciar as unidades administrativas responsáveis pela execução da despesa, classificando os órgãos e fixando responsabilidades entre esses, com consequentes controles e avaliações de acordo com a programação orçamentária, observado o seguinte:\na) a classificação institucional deverá obedecer a legislação que norteia a organização administrativa, bem como as legislações que instituírem fundos especiais;\ne\nb) as alterações na estrutura administrativa, procedidas após a aprovação da lei orçamentária poderão ser efetivadas a partir do exercício seguinte, conforme a conveniência da administração municipal, adequando o orçamento em execução às finalidades da nova estrutura organizacional;\nII - Classificação Funcional, que compreenderá as seguintes categorias:\na) Função, correspondendo ao nível máximo de agregação das ações desenvolvidas pelo Município;\nb) Subfunção, representando uma partição da função, visando a agregar determinado subconjunto de despesa do setor público; e\nc) Programas, compreendendo as partes do conjunto de ações e recursos da subfunção a que estejam vinculados, necessárias ao atingimento de produtos finais; e\nIII - Classificação da Natureza da Despesa, com os seguintes desdobramentos:\nCATEGORIAS ECONÔMICAS GRUPOS DE NATUREZA DE DESPESA MODALIDADES DE APLICAÇÃO ELEMENTOS DE DESPESA\n§ 1º - Cada programa identificará as ações necessárias para atingir os seus objetivos, sob a forma de projetos, atividades, especificando os valores, as metas e as unidades orçamentárias responsáveis pela realização da ação.\n§ 2º - Cada projeto ou atividade estará vinculado a uma função, a uma subfunção e a um programa.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - A lei orçamentária discriminará em categorias de programação específicas as dotações destinadas:\nI - à concessão de subvenções, auxílios e contribuições;\nII - ao pagamento de precatórios judiciários; e\nIII - à amortização, aos juros e à correção da dívida fundada interna.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - O projeto de lei orçamentária que o Poder Executivo encaminhará à Câmara Municipal será constituído de mensagem circunstanciada, projeto de lei, tabelas e especificação de programas especiais de trabalho, definidos no artigo 22 da Lei Federal nº 4.320/1964, além dos quadros constantes em seu artigo 2º, e, ainda, do seguinte:\nI - previsão das receitas, observada para a sua estimativa a metodologia definida no artigo 9º desta Lei;\nII - demonstrativo das despesas entre órgãos, unidades e funções de governo; e\nIII - demonstrativo comprovando gastos na educação, na saúde e com pessoal.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - As ações de governo, tanto as de natureza de manutenção quanto as de investimentos, serão apresentadas na forma de categoria de programação, por unidade orçamentária, projeto/atividade, evitando-se créditos com finalidade imprecisa.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - A previsão das receitas observará as normas técnicas e legais, considerará os efeitos das alterações na legislação, da variação do índice de preços, do Produto Interno Bruto (PIB), da evolução da receita, do crescimento econômico ou de qualquer outro fator relevante.\n§ 1º - O Demonstrativo I do Anexo de Metas Fiscais apresentará, em valores correntes, a previsão da receita total da administração direta, fundacional, autárquica e dos fundos especiais.\n§ 2º - Os valores estimados no Demonstrativo I servirão como base para a projeção das receitas e despesas na elaboração da lei orçamentária anual.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS DIRETRIZES GERAIS PARA A ELABORAÇÃO DOS ORÇAMENTOS DO MUNICÍPIO\nArt. 10 - A elaboração do projeto de lei e a aprovação da lei orçamentária de 2023 atenderão os preceitos dos §§ 5º, 6º, 7º e 8º do artigo 165 da Constituição Federal e do § 3º do artigo 70 da Lei Orgânica do Município de Toledo, e serão realizados de modo a evidenciar a transparência da gestão fiscal, observando o princípio da publicidade e permitindo-se amplo acesso da sociedade a todas as informações relativas a cada uma dessas etapas, bem como levarão em conta a obtenção dos resultados previstos no Anexo de Metas Fiscais que integra a presente Lei.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - O orçamento municipal compreenderá as receitas e despesas da administração direta, fundacional, autárquica e dos fundos especiais, de modo a evidenciar as políticas e programas de governo, obedecidos, na sua elaboração, os princípios da anualidade, unidade, equilíbrio, exclusividade, especificação, universalidade, programação e clareza.\nParágrafo único - Para a elaboração do orçamento, o Município seguirá as normas da Secretaria do Tesouro Nacional e do Tribunal de Contas do Paraná.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - O orçamento municipal contemplará dotações para a execução de investimentos e para a manutenção e a conservação do patrimônio público.\nParágrafo único - Os investimentos em andamento e a manutenção e conservação do patrimônio público terão prioridade na aplicação dos recursos, atendendo ao disposto no artigo 45 da Lei Complementar nº 101/2000.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 - O orçamento municipal poderá consignar recursos para financiar serviços de sua responsabilidade a serem executados por entidades de direito público ou privado, mediante contratos ou convênios, desde que sejam de conveniência do governo e tenham demonstrado padrão de eficiência no cumprimento dos objetivos determinados, observado o disposto no artigo 141 da Lei Orgânica do Município.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 - O orçamento-programa do Município de Toledo para o exercício de 2023 será elaborado em valores de julho de 2022, sendo possível corrigi-los no mês de dezembro de 2021 mediante a aplicação do IGP-M ou outro índice oficial que venha a substituí-lo, referente ao período de julho a novembro de 2022.\n§ 1º - Após a publicação do decreto de abertura dos orçamentos da administração direta e indireta, estes poderão ser corrigidos pelo índice estipulado no caput deste artigo, para manter-se o valor aquisitivo da moeda.\n§ 2º - A correção do orçamento poderá ser realizada em dotações específicas ou em todas as dotações proporcionalmente, desde que não ultrapasse o valor total da correção.\n§ 3º - O limite a ser estabelecido para o manejo orçamentário e para a abertura de créditos adicionais suplementares no orçamento-programa da administração direta, fundacional, autárquica e de fundos especiais será calculado, independentemente, sobre os valores orçamentários atualizados, na forma do disposto neste artigo.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15 - A previsão de recursos oriundos de operações de crédito não poderá ultrapassar o limite estabelecido pelo Senado Federal e pelo § 2º do artigo 12 da Lei Complementar nº 101/2000.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16 - O Poder Executivo municipal colocará à disposição da Câmara Municipal as estimativas das receitas para o exercício de 2023, inclusive da receita corrente líquida.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17 - Os Poderes Executivo e Legislativo do Município, em cumprimento ao disposto no artigo 7º da Lei Federal nº 4.320/1964, ficam autorizados a realizar manejo orçamentário, na forma de créditos adicionais suplementares, no orçamento da administração direta, indireta, autárquica, fundacional e de fundos especiais, independentemente, até o limite de vinte por cento do valor total previsto do orçamento.\n§ 1º - O manejo orçamentário constitui-se na reprogramação ou reavaliação das prioridades das ações mediante a realocação de recursos de uma categoria de programação para outra, de um órgão para outro e de uma unidade orçamentária para outra.\n§ 2º - A reprogramação referida no § 1º deste artigo será realizada na forma de transferência, transposição e remanejamento dos recursos.\n§ 3º - Para efeito desta Lei, entende-se por:\nI - transferência, a realocação de recursos que ocorre dentro do mesmo órgão, num mesmo programa de trabalho, entre as categorias econômicas de despesa, mantendo-se o programa em funcionamento;\nII - transposição, a realocação de recursos que ocorre entre programas de trabalho, dentro do mesmo órgão, ampliando, desta forma, um programa previsto na lei orçamentária com recursos de outro também nela previsto;\nIII - remanejamento, a realocação de recursos em sede intraorganizacional, ou seja, de um órgão/entidade para outro, repriorizando as ações governamentais.\n§ 4º - Excluem-se do limite de que trata o caput deste artigo os créditos adicionais suplementares e especiais que decorrerem de leis municipais específicas aprovadas no exercício.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "## CAPÍTULO V DAS DIRETRIZES GERAIS PARA A EXECUÇÃO DOS ORÇAMENTOS\nArt. 18 - A execução dos orçamentos obedecerá:\nI - o equilíbrio entre receitas e despesas;\nII - as normas relativas ao controle de custos e a avaliação dos resultados dos programas financiados com recursos orçamentários;\nIII - as condições e exigências para transferências de recursos a instituições públicas e privadas;\nIV - a forma de utilização e montante da reserva de contingência;\nV - as condições e exigências para o custeio de despesas de outros entes da Federação; e\nVI - as normas do Tribunal de Contas do Estado do Paraná e da Secretaria do Tesouro Nacional quanto à aplicação da classificação institucional, classificação funcional programática, classificação das naturezas de despesa, classificação da receita, fontes de recurso, modalidades de aplicação, indicadores de uso e grupos de arrecadação nos orçamentos fiscal e da seguridade social.\n§ 1º - O montante da despesa a ser empenhada em 2023 não ultrapassará a realização da receita orçamentária no mesmo período.\n§ 2º - Se verificado que a realização da receita poderá não comportar o cumprimento das metas de resultado primário ou nominal estabelecidas no Anexo de Metas Fiscais, o Executivo promoverá a limitação de empenhos e movimentação financeira, conforme os seguintes critérios:\nI - redução dos investimentos realizados com recursos próprios;\nII - redução dos serviços extras (horas-extras) executados pelos servidores públicos;\nIII - redução do número de estagiários contratados;\nIV - redução das despesas com os serviços de energia elétrica, telefone, água e esgoto;\nV - redução dos custos de manutenção dos veículos automotores;\nVI - redução do custo com serviços terceirizados para manutenção da estrutura física e limpeza dos prédios públicos; e\nVII - redução do custo com atividades administrativas.\n§ 3º - A limitação dos empenhos de que trata o § 2º poderá ser feita de forma proporcional sobre todos os itens ou somente sobre um item, conforme conveniência da administração.\n§ 4º - O Executivo expedirá ato determinando índice de redução de empenhos sobre os itens definidos no § 2º deste artigo, além de determinar, dentro de cada item, os subitens que serão reduzidos.\n§ 5º - Não serão objeto de limitação de empenhos as obrigações constitucionais e legais e as relativas ao pagamento da dívida fundada interna.\n§ 6º - Os custos e resultados das ações governamentais de que trata o inciso II do caput deste artigo serão apurados e/ou controlados através de contabilidade pública.\n§ 7º - A transferência de recursos a instituições privadas para atendimento de despesas correntes ou de capital, compreendidas as subvenções sociais e contribuições, deverão ser autorizadas por lei específica e estar previstas no orçamento, compreendidos os créditos especiais, e atender às disposições do parágrafo único do artigo 16, do parágrafo único do artigo 18 e dos artigos 17, 19 e 21, todos da Lei Federal nº 4.320/1964, Lei Federal nº 13.019/2014 e da Resolução nº 28/2011, alterada pela Resolução nº 46/2014, e Instrução Normativa nº 61/2011, do Tribunal de Contas do Estado do Paraná.\n§ 8º - O montante da reserva de contingência para o exercício financeiro de 2023 será de, no mínimo, 0,4% (quatro décimos por cento) da receita corrente líquida, destinada ao atendimento de passivos contingentes e outros riscos imprevistos e a servir como fonte de recursos para a abertura de créditos adicionais suplementares e especiais na reprogramação ou reavaliação das prioridades das ações governamentais.\n§ 9º - O Município poderá contribuir para o custeio de despesas de competência de outros entes da Federação, desde que cumpridas as condições dos incisos I e II do artigo 62 da Lei Complementar nº 101/2000.\n§ 10 - O Município poderá destinar recursos para, direta ou indiretamente, cobrir necessidades de pessoas físicas ou jurídicas, desde que autorizado por lei específica, haja previsão no Plano Plurianual vigente e cumpra as condições dos §§ 1º e 2º do artigo 26 da Lei Complementar nº 101/2000.\n§ 11 - Os Poderes Executivo e Legislativo municipais ficam autorizados a proceder às alterações informadas no inciso VI do caput deste artigo para atender as exigências do Tribunal de Contas do Estado do Paraná e as necessidades de execução.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19 - Até trinta dias após a publicação da lei orçamentária, o Poder Executivo:\nI - estabelecerá a programação financeira e o cronograma de execução mensal de desembolso; e\nII - disporá em metas mensais de arrecadação, a receita anual do Município.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20 - As despesas relativas à publicação dos atos oficiais do Município e à divulgação de programas, campanhas e atividades municipais, não poderão ultrapassar, no ano de 2023, o limite de 2% (dois por cento) das receitas correntes do mesmo período.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21 - A execução orçamentária deve obedecer aos preceitos do artigo 72 da Lei Orgânica do Município de Toledo.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DAS DISPOSIÇÕES SOBRE AS ALTERAÇÕES NA LEGISLAÇÃO TRIBUTÁRIA\nArt. 22 - Na estimativa das receitas do projeto de lei orçamentária anual serão considerados os efeitos de alterações na legislação tributária ou na base de cálculo das transferências constitucionais efetivados e/ou autorizados até 30 de setembro de 2022.\n§ 1º - As leis de alteração na legislação tributária, referentes a descontos para pagamento à vista e/ou para parcelamento de créditos tributários, que são reeditadas anualmente, deverão também ter seus efeitos considerados na projeção da receita para o exercício de 2023.\n§ 2º - Havendo aumento da receita em razão de modificações na legislação tributária nacional ou no aumento de alíquotas de repasse das transferências constitucionais, este valor poderá ser utilizado como crédito adicional suplementar ou como recurso para abertura de crédito adicional especial.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS DO MUNICÍPIO COM PESSOAL, ENCARGOS SOCIAIS E SERVIÇOS COM TERCEIROS\nArt. 23 - No exercício financeiro de 2023, as despesas com pessoal, ativo e inativo, e encargos sociais dos Poderes Executivo e Legislativo do Município de Toledo, observarão os limites estabelecidos na Lei Complementar nº 101/2000, assegurada a revisão geral anual, conforme dispõe o inciso X do artigo 37 da Constituição Federal.\n§ 1º - O Município poderá conceder vantagens ou aumento de remuneração aos servidores e empregados públicos municipais, desde que observados os limites legais e autorizados por lei específica.\n§ 2º - Para atender as demandas do serviço público, o Município poderá efetuar alterações no plano de cargos, empregos e funções e na estrutura de carreira dos servidores, desde que autorizado por lei específica, bem como realizar a contratação ou admissão de pessoal até o limite de vagas estipulado no respectivo plano.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24 - Se a despesa total com pessoal ultrapassar os limites estabelecidos na Lei Complementar nº 101/2000, o percentual excedente deverá ser eliminado nos dois quadrimestres seguintes, sendo pelo menos um terço no primeiro.\nParágrafo único - Para o cumprimento dos limites estabelecidos no caput deste artigo, o Município de Toledo adotará as seguintes providências, pela ordem:\nI - redução das horas-extras realizadas pelos servidores municipais;\nII - redução em, pelo menos, vinte por cento das despesas com cargos em comissão e funções de confiança, seja pela extinção de cargos e funções ou pela redução de valores a eles atribuídos;\nIII - exoneração dos servidores não-estáveis; e\nIV - exoneração de servidor estável, desde que ato normativo especifique a atividade funcional, o órgão ou unidade administrativa objeto da redução de pessoal.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25 - No exercício de 2023, a realização de serviço extraordinário, quando a despesa de pessoal houver extrapolado 95% (noventa e cinco por cento) dos limites referidos no artigo 20 da Lei de Responsabilidade Fiscal, exceto para o caso previsto no inciso II do § 6º do artigo 57 da Constituição Federal, somente poderá ocorrer para o atendimento de relevante interesse público decorrente de situações emergenciais de risco ou de prejuízo para a sociedade.\nParágrafo único - A autorização para a realização de serviço extraordinário, no âmbito do Poder Executivo, nas condições estabelecidas no caput deste artigo, é de exclusiva competência do Chefe do Poder Executivo.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII DO ANEXO DE METAS FISCAIS\nArt. 26 - O Anexo de Metas Fiscais foi elaborado com base no Manual de Elaboração do Anexo de Metas Fiscais, editado pela Secretaria do Tesouro Nacional do Ministério da Fazenda, e abrange os órgãos da administração direta e indireta, estando dividido nos seguintes demonstrativos:\nI - Demonstrativo I - Metas Anuais;\nII - Demonstrativo II - Avaliação do Cumprimento das Metas Fiscais do Exercício Anterior;\nIII - Demonstrativo III - Metas Fiscais Atuais Comparadas com as Fixadas nos Três Exercícios Anteriores;\nIV - Demonstrativo IV - Evolução do Patrimônio Líquido;\nV - Demonstrativo V - Origem e Aplicação dos Recursos Obtidos com a Alienação de Ativos;\nVI - Demonstrativo VI - Avaliação da Situação Financeira e Atuarial do Regime Próprio de Previdência dos Servidores Públicos;\nVII - Demonstrativo VII - Estimativa e Compensação da Renúncia de Receita; e\nVIII - Demonstrativo VIII - Margem de Expansão das Despesas Obrigatórias de Caráter Continuado.\n§ 1º - Para a elaboração dos demonstrativos do Anexo de Metas Fiscais, foi utilizada a metodologia e memória de cálculo representada nos Anexos I, II, III, IV, V, VI e VII, que são parte integrante desta Lei.\n§ 2º - Após a apuração do Resultado Nominal do exercício de 2022, a administração municipal poderá reestimar o Resultado Primário e o Resultado Nominal previsto para o exercício de 2023, devendo elaborar esta reestimativa até o envio ao Tribunal de Contas do Estado do Paraná da primeira remessa das informações relativas ao exercício de 2023.\n§ 3º - Para a reestimativa dos Resultados Primário e Nominal a que se refere o § 2º deste artigo deverão ser elaboradas novas memórias de cálculo e refeitos os demonstrativos do Anexo de Metas Fiscais pertinentes ao assunto.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "## CAPÍTULO IX DO ANEXO DE RISCOS FISCAIS\nArt. 27 - Os Riscos Fiscais informados seguidamente em exercícios anteriores serão incluídos no orçamento conforme instrução do Manual de Demonstrativos Fiscais - 12ª Edição, aprovado através da Portaria nº 924, de 8 de julho de 2021, alterada pela Portaria nº 1.130, de 4 de novembro de 2021, da Secretaria do Tesouro Nacional.\nParágrafo único - O Município poderá adequar o Anexo de Riscos Fiscais no surgimento de riscos fiscais, mediante lei específica.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "## CAPÍTULO X DAS DISPOSIÇÕES GERAIS\nArt. 28 - Para cada fundo especial será elaborado plano de aplicação, cujo conteúdo estabelecerá:\nI - as fontes de recursos financeiros, determinadas pela lei de criação, classificadas nas categorias econômicas das Receitas Correntes e Receitas de Capital;\ne\nII - as aplicações, onde serão discriminadas:\na) as ações que serão desenvolvidas através do fundo; e\nb) os recursos destinados ao cumprimento das metas e das ações, classificadas sob as categorias econômicas de Despesas Correntes e Despesas de Capital.\nParágrafo único - Os planos de aplicação serão parte integrante do orçamento do Município.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29 - Nas ações dos fundos municipais e na programação de seus gastos, observar-se-ão as prioridades e metas constantes do Anexo de Metas e Prioridades desta Lei.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30 - Na elaboração do orçamento de investimentos da empresa municipal serão observadas as diretrizes de que trata esta Lei.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31 - O orçamento de investimentos da empresa municipal compreenderá os programas de investimentos das empresas em que o Município, direta ou indiretamente, detenha o capital ou a maioria do capital social com direito a voto.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32 - Os investimentos à conta dos recursos oriundos da participação acionária do Município serão programados de acordo com as dotações previstas no orçamento geral do Município.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33 - Não sendo encaminhado ao Poder Executivo o autógrafo da Lei Orçamentária Anual até 31 de dezembro de 2022, fica o Poder Executivo autorizado a executar a programação dele constante, até o limite de 1/12 (duodécimo) do projeto de lei orçamentária anual ao mês em que não se dispuser da aprovação do orçamento.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34 - Caberá ao órgão de planejamento do Município a elaboração das propostas de orçamentos de que trata a presente Lei e contará com o apoio das secretarias municipais.\nParágrafo único - A participação popular para a elaboração da proposta orçamentária dar-se-á através da realização de audiência pública, onde os representantes dos segmentos organizados da comunidade e a população em geral apresentarão suas proposições.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35 - Obedecidos os limites e disposições legais, em especial o artigo 38 e seus parágrafos, incisos e alíneas da Lei Complementar nº 101/2000, além das Resoluções do Senado Federal, o Município poderá, para atender insuficiência de caixa durante o exercício financeiro, realizar Operação de Crédito por Antecipação de Receita (ARO).\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36 - Consideram-se como irrelevantes, para os efeitos do § 3º do artigo 16 da Lei Complementar nº 101/2000, as despesas com obras, serviços e compras que não ultrapassem os limites dispostos nos incisos I, II e III do artigo 75 da Lei Federal nº 14.133/2021.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37 - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 27 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.495, de 27 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02494",
+   "short": "Lei 2494/2022",
+   "title": "Lei nº 2.494, de 19 de setembro de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2339",
+   "first_law": "lei-2022-02494",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-20",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2339/lei_g_2.494.2022.pdf",
+     "sha256": "99a4c72dc7f08f58bd1357adcf42f63ed0c0e3748d06cf98dcbfb1537953bc38",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.494, de 19 de setembro de 2022 Altera a legislação que institui o \"Programa Prata da Casa\" no Município de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei altera a legislação que institui o \"Programa Prata da Casa\" no Município de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A Lei nº 2.465, de 12 de julho de 2022, que institui o \"Programa Prata da Casa\" no Município de Toledo, passa a vigorar com as seguintes alterações:\n\"Art. 2º - Fica instituído o \"Programa Prata da Casa\", que visa incentivar a apresentação de artistas locais em eventos que contenham financiamento público municipal ou sejam realizados pelo Poder Executivo municipal.\n...\n§ 2º - Consideram-se artistas locais aqueles residentes no Município de Toledo e, no caso de pluralidade de componentes, aquela coletividade que contemple a maioria de integrantes que no Município residam.\n...\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Fica revogado o § 4º do artigo 2º da Lei nº 2.465, de 12 de julho de 2022.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 19 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.494, de 19 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02490",
+   "short": "Lei 2490/2022",
+   "title": "Lei nº 2.490, de 12 de setembro de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2333",
+   "first_law": "lei-2022-02490",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-13",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2333/lei_g_2.490.2022.pdf",
+     "sha256": "c797d23d3d0812cebb00fcf9afc649aa188d328e950c5ae49db74df2612e120e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.490, de 12 de setembro de 2022 Declara de utilidade pública municipal a Associação de Pilotos de Kart de Toledo - APIKARTT.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei declara de utilidade pública municipal a Associação de Pilotos de Kart de Toledo - APIKARTT.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica declarada de utilidade pública a Associação de Pilotos de Kart de Toledo - APIKARTT, situada na Rua Doutor Percimo Chiaretto, nº 23, no Jardim Gisela, CEP 85.905-130, entidade civil de direito privado, sem fins lucrativos, inscrita no CNPJ sob nº 44.520.185/0001-30, com sede e foro no Município e Comarca de Toledo, Estado do Paraná.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 12 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.490, de 12 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02486",
+   "short": "Lei 2486/2022",
+   "title": "Lei nº 2.486, de 6 de setembro de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2327",
+   "first_law": "lei-2022-02486",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-06",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2327/lei_g_2.486.2022.pdf",
+     "sha256": "411c3ae27cada5845241cce4c4378f5fb15ebceb1f2a8839ec93b3a440fc76a9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.486, de 6 de setembro de 2022 Altera a legislação que estabelece normas para as eleições de diretores de escolas e de Centros Municipais de Educação Infantil (CMEIs) da rede pública municipal de ensino de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei altera a legislação que estabelece normas para as eleições de diretores de escolas e de CMEIs da rede pública municipal de ensino de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A Lei \"R\" nº 118, de 12 de setembro de 2014, passa a vigorar com as seguintes alterações:\n\"Art. 3º - ...\nI - ...\n...\nd) nos quatro anos que antecedem a eleição, tenham atuado como regente de sala, em pelo menos, um ano;\n...\nh) não tenham exercido função de diretor de escola municipal ou CMEI por período total superior a 1 (um) ano, em Toledo, nas últimas duas gestões escolares consecutivas, seja por eleição ou por indicação;\n...\nl) tenham realizado a formação de gestão e legislação ofertada pela Secretaria da Educação de Toledo e sido aprovados previamente em avaliação, com aproveitamento mínimo de 70% (setenta por cento) e com frequência mínima de 90% (noventa por cento).\n...\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Ficam revogados o artigo 16 e seu parágrafo único da Lei \"R\" nº 118, de 12 de setembro de 2014.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 6 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.486, de 6 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02485",
+   "short": "Lei 2485/2022",
+   "title": "Lei nº 2.485, de 5 de setembro de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2326",
+   "first_law": "lei-2022-02485",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-06",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2326/lei_g_2.485.2022.pdf",
+     "sha256": "15446ddc3bba668f39f8d8a72fa842d8d02ab7ead4add7970b0a318eec0a1869",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.485, de 5 de setembro de 2022 Altera a legislação que dispõe sobre o Plano de Cargos, Carreiras e Remuneração para os profissionais do quadro do magistério público municipal de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei altera a legislação que dispõe sobre o Plano de Cargos, Carreiras e Remuneração para os profissionais do quadro do magistério público municipal de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Anexo I da Lei nº 2.074, de 14 de outubro de 2011, com as modificações efetuadas posteriormente, passa a vigorar com as alterações constantes do que acompanha este diploma legal.\nParágrafo único - As alterações procedidas no Anexo a que se refere o caput deste artigo implicam a criação dos seguintes cargos de provimento efetivo, no Grupo Ocupacional B-8:\nI - de mais 295 (duzentos e noventa e cinco) de Professor de Educação Infantil T40;\nII - de mais 30 (trinta) de Professor de Educação Física;\nIII - de mais 100 (cem) de Professor II T20;\nIV - de mais 10 (dez) de Professor II T20 Bilíngue de Apoio;\nV - de mais 10 (dez) de Professor II T20 Bilíngue para o Atendimento Educacional Especializado - Surdez (AEE-Surdez); e\nVI - de mais 10 (dez) de Professor II T20 Bilíngue para o Ensino de Libras.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Fica facultado aos servidores titulares do cargo de Professor de Educação Infantil, com jornada de 7 (sete) horas diárias e 35 (trinta e cinco) horas semanais, mediante assinatura de termo de opção, ampliar a sua jornada de trabalho para 8 (oito) horas diárias e 40 (quarenta) horas semanais, com o respectivo enquadramento no cargo de Professor de Educação Infantil T40, Padrão 02 da Tabela B-3 da Lei nº 2.074, de 2011, na mesma Referência em que se encontram atualmente.\n§ 1º - A opção a que se refere o caput deste artigo deverá ser manifestada pelos servidores titulares do cargo de Professor de Educação Infantil (7 horas diárias e 35 horas semanais) no prazo de até 45 (quarenta e cinco) dias após a publicação desta Lei, em formulário específico endereçado, mediante protocolo, à Secretaria de Recursos Humanos do Município.\n§ 2º - Findo o prazo estabelecido no § 1º deste artigo, os servidores que não tenham efetuado a opção referida no caput, permanecerão no cargo de Professor de Educação Infantil (7 horas diárias e 35 horas semanais), em quadro em extinção, tornando-se automaticamente extinto na medida em que ocorrer a sua vacância.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 5 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.485, de 5 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02484",
+   "short": "Lei 2484/2022",
+   "title": "Lei nº 2.484, de 31 de agosto de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2324",
+   "first_law": "lei-2022-02484",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-01",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2324/lei_g_2.484.2022.pdf",
+     "sha256": "34336555750b43f70917ac4edf1c4614eb278f1e63b73ff8eb147e88178d9a15",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.484, de 31 de agosto de 2022 Dispõe sobre a obrigatoriedade de consulta à Agência do Trabalhador de Toledo pelas empresas concessionárias, permissionárias e terceirizadas de serviços públicos do Município de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei dispõe sobre a obrigatoriedade de consulta à Agência do Trabalhador de Toledo pelas empresas concessionárias, permissionárias e terceirizadas de serviços públicos do Município de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para a contratação de seus trabalhadores, as empresas concessionárias, permissionárias e terceirizadas de serviços públicos municipais ficam obrigadas a consultar o banco de dados do Sistema Nacional de Emprego (SINE) - Agência do Trabalhador de Toledo.\n§ 1º - Realizada a consulta, quando as vagas disponíveis não puderem ser preenchidas por aquelas apresentadas pela Agência do Trabalhador de Toledo, as empresas poderão contratar os trabalhadores por outro meio.\n§ 2º - A empresa solicitará à Agência do Trabalhador de Toledo a emissão de declaração de inexistência de vagas, a qual informará a ausência de inscritos para o perfil da atividade a ser desenvolvida.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° - A administração municipal poderá oferecer um espaço físico para a realização de entrevistas, treinamentos e orientações necessárias à contratação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° - Os editais de licitação que visem à contratação de empresas concessionárias, permissionárias ou terceirizadas de serviços públicos conterão informações sobre o contido nesta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - A empresa que contratar em desrespeito ao disposto nesta Lei estará sujeita às sanções administrativas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - O Poder Executivo regulamentará esta Lei no prazo de até 60 (sessenta) dias, contados da data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 31 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.484, de 31 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02483",
+   "short": "Lei 2483/2022",
+   "title": "Lei nº 2.483, de 31 de agosto de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2323",
+   "first_law": "lei-2022-02483",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-01",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2323/lei_g_2.483.2022.pdf",
+     "sha256": "3b54f49fbbd0d287b8787deb22ef6f91756562714756701e58d7276ccde7a869",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.483, de 31 de agosto de 2022 Altera o Código de Posturas do Município de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei altera o Código de Posturas do Município de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O artigo 226 da Lei nº 2.369, de 23 de dezembro de 2021, que dispõe sobre o Código de Posturas do Município de Toledo, passa a vigorar com as seguintes alterações:\n\"Art. 226 - As ruas, os logradouros e os próprios públicos municipais receberão, preferencialmente, denominação que relembre os pioneiros toledanos ou os toledanos de atuação marcante na vida da comunidade.\n§ 1º - Para a denominação das vias e logradouros públicos serão obedecidos os seguintes critérios:\nI - se o nome da pessoa homenageada for muito extenso, será reduzido para o nome comum pelo qual era conhecida;\nII - não haverá em uma mesma área urbana duas ruas com o mesmo nome; e\nIII - só será dado nome de pessoa já falecida.\n§ 2º - Por ocasião da indicação de nomes para atendimento do disposto no caput deste artigo, proceder-se-á à coleta, se disponibilizada pelos familiares, de dados biográficos.\n§ 3º - A alteração de nomes de ruas e de logradouros públicos dependerá de consulta prévia junto à população afetada.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 31 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.483, de 31 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02482",
+   "short": "Lei 2482/2022",
+   "title": "Lei nº 2.482, de 31 de agosto de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2322",
+   "first_law": "lei-2022-02482",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-01",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2322/lei_g_2.482.2022.pdf",
+     "sha256": "d3089375b12f6258859cb04e3e93b43b2e4fb42c96c99a208309f550eae1c740",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.482, de 31 de agosto de 2022 Altera a legislação que dispõe sobre o Conselho Municipal de Política Cultural de Toledo (CMPC).\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei altera a legislação que dispõe sobre o Conselho Municipal de Política Cultural de Toledo (CMPC).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O artigo 4º da Lei nº 2.081, de 9 de dezembro de 2011, passa a vigorar com as seguintes alterações:\n\"Art. 4º - O Conselho Municipal de Política Cultural será constituído por vinte e quatro membros titulares e respectivos suplentes, que representem o Poder Público e áreas e segmentos culturais da sociedade civil organizada, assim definidos:\nI - ...\n...\nc) ...\n1. do Gabinete do Prefeito;\n2. de Assistência Social;\n...\n4. de Políticas para Infância, Juventude, Mulher, Família e Desenvolvimento Humano;\n...\nII - ...\n...\nc) ...\n...\n3. artes plásticas, conjunto do audiovisual, da fotografia e das artes gráficas;\n...\n9. movimentos sociais, tradições e festejos, gastronomia e cultura popular;\n...\n§ 3º - O mandato dos conselheiros e suplentes será de dois anos, sendo permitida a sua recondução por, no máximo, duas vezes para o mandato imediatamente subsequente.\n...\n§ 7º - No momento da realização dos Fóruns para preenchimento de vagas de representantes da sociedade civil organizada do Conselho Municipal de Política Cultural de Toledo dar-se-á preferência aos indivíduos que já apresentem articulações e conhecimento dos segmentos que desejam representar.\n...\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Ficam revogados os itens 5 e 6 da alínea \"c\" do inciso I e os itens 4 e 11 da alínea \"c\" do inciso II do caput do artigo 4º da Lei nº 2.081, de 9 de dezembro de 2011.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 31 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.482, de 31 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02480",
+   "short": "Lei 2480/2022",
+   "title": "Lei nº 2.480, de 23 de agosto de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2320",
+   "first_law": "lei-2022-02480",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-24",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2320/lei_g_2.480.2022.pdf",
+     "sha256": "7d44db6ea21869b659505a832d97eba71b0017c04582eb8847dc93b1ea64952f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.480, de 23 de agosto de 2022 Autoriza o Executivo municipal a abrir crédito adicional suplementar no orçamento-programa do Município de Toledo, para o exercício de 2022.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei autoriza o Executivo municipal a abrir crédito adicional suplementar no orçamento-programa do Município de Toledo, para o exercício de 2022.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Executivo municipal autorizado a abrir no orçamento-programa do Município de Toledo, para o exercício de 2022, crédito adicional suplementar no valor de R$ 1.432.138,46 (um milhão quatrocentos e trinta e dois mil cento e trinta e oito reais e quarenta e seis centavos), mediante a suplementação das seguintes naturezas de despesa e fontes de recurso no orçamento da administração direta:\nPROJETO/ATIVIDADE 03.001 - 08.244.0006.1-017 RESTAURANTES POPULARES E COZINHA SOCIAL 4.4.90.51.00.00 OBRAS E INSTALAÇÕES ................................................................................................... R$ 352.800,00 01130 10231 1006 / 3 / 99 / 1 / 2 CONVÊNIO ITAIPU Nº 4500060999......................................................... R$ 352.800,00 PROJETO/ATIVIDADE 03.003 - 04.122.0007.1-020 CONSTRUÇÃO, AMPLIAÇÃO E REFORMA DOS PRÉDIOS PRÓPRIOS 4.4.90.51.00.00 OBRAS E INSTALAÇÕES ................................................................................................... R$ 352.800,00 01410 10231 1006 / 3 / 99 / 1 / 2 CONVÊNIO ITAIPU Nº 4500060999......................................................... R$ 352.800,00 PROJETO/ATIVIDADE 08.001 - 13.122.0002.2-069 ATIVIDADES DO GABINETE DA SECRETARIA DA CULTURA 3.3.90.14.00.00 DIÁRIAS - CIVIL ................................................................................................................... R$ 2.000,00 04780 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 2.000,00 PROJETO/ATIVIDADE 08.002 - 13.392.0022.2-073 MANUTENÇÃO DAS ATIVIDADES DAS BIBLIOTECAS MUNICIPAIS 3.3.90.30.00.00 MATERIAL DE CONSUMO ................................................................................................. R$ 3.000,00 05120 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 3.000,00 PROJETO/ATIVIDADE 08.002 - 13.392.0022.2-074 ATIVIDADES CULTURAIS 3.3.90.36.00.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA FÍSICA ................................................ R$ 38.000,00 05270 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 38.000,00 PROJETO/ATIVIDADE 12.005 - 18.541.0032.2-132 MANUTENÇÃO DAS ATIVIDADES DO FUNDO MUNICIPAL DO MEIO AMBIENTE 4.4.90.52.00.00 EQUIPAMENTOS E MATERIAL PERMANENTE ................................................................ R$ 182.324,99 10810 10043 555 / 99 / 99 / 0 / 0 SANEPAR - CONTR DE CONCESSÃO FUNDO DO MEIO AMBIENTE . R$ 182.324,99 PROJETO/ATIVIDADE 14.002 - 10.301.0040.2-155 IMPL SERV BÁSICOS DE SAÚDE NAS UNID DE SAÚDE 4.4.90.52.00.00 EQUIPAMENTOS E MATERIAL PERMANENTE ................................................................ R$ 130.000,00 19530 10265 518 / 9 / 2 / 5 / 20 TRANSF SESA INVEST P/ AQUISIÇÃO DE EQUIP RES 773/2019 ......... R$ 130.000,00 PROJETO/ATIVIDADE 14.002 - 10.301.0040.2-156 AMPLIAÇÃO E MANUTENÇÃO DA FROTA DE VEÍCULOS 4.4.90.52.00.00 EQUIPAMENTOS E MATERIAL PERMANENTE ................................................................ R$ 170.000,00 19540 10264 518 / 9 / 2 / 5 / 20 TRANSF SESA INVEST P/ O TRANSP SANITÁRIO RES 769/2019 ......... R$ 170.000,00 PROJETO/ATIVIDADE 14.002 - 10.302.0042.2-163 MANUTENÇÃO DAS ATIVIDADES DO CISCOPAR 3.3.41.41.00.00 CONTRIBUIÇÕES ............................................................................................................... R$ 162.013,47 13540 494 494 / 9 / 2 / 6 / 2 0 Bloco de Custeio das Ações e Serviços Públicos de Saúde ......................... R$ 108.008,98 13550 10193 494 / 9 / 2 / 5 / 2 0 TRANSF SESA CAPS AD III REGIONAL .................................................. R$ 54.004,49 PROJETO/ATIVIDADE 14.002 - 10.302.0042.2-164 MANUTENÇÃO DAS AÇÕES DE SAÚDE MENTAL 3.3.90.36.00.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA FÍSICA ................................................ R$ 39.200,00 13940 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 39.200,00 TOTAL DA SUPLEMENTAÇÃO NO ORÇAMENTO DA ADMINISTRAÇÃO DIRETA ................................ R$ 1.432.138,46\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Para a abertura do crédito de que trata o artigo anterior, serão utilizados os seguintes recursos no orçamento da administração direta:\nI - os cancelamentos parciais das seguintes naturezas de despesa e fontes de recurso:\nPROJETO/ATIVIDADE 08.002 - 13.122.0002.2-070 ATIVIDADES DO DEPARTAMENTO DE CULTURA 3.3.90.14.00.00 DIÁRIAS - CIVIL ................................................................................................................... R$ 2.000,00 04870 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 2.000,00 PROJETO/ATIVIDADE 08.002 - 13.392.0022.2-073 MANUTENÇÃO DAS ATIVIDADES DAS BIBLIOTECAS MUNICIPAIS 4.4.90.52.00.00 EQUIPAMENTOS E MATERIAL PERMANENTE ................................................................ R$ 3.000,00 05210 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 3.000,00 PROJETO/ATIVIDADE 08.002 - 13.392.0022.2-074 ATIVIDADES CULTURAIS 3.3.90.31.00.00 PREMIAÇÕES CULTURAIS, ARTÍSTICAS, CIENTÍFICAS, DESPORTIVAS E OUTRAS . R$ 38.000,00 05240 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 38.000,00 PROJETO/ATIVIDADE 12.005 - 18.541.0032.2-132 MANUTENÇÃO DAS ATIVIDADES DO FUNDO MUNICIPAL DO MEIO AMBIENTE 3.3.90.39.00.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA ........................................... R$ 182.324,99 10780 10043 555 / 99 / 99 / 0 / 0 SANEPAR - CONTR DE CONCESSÃO FUNDO DO MEIO AMBIENTE . R$ 182.324,99 PROJETO/ATIVIDADE 14.002 - 10.301.0040.2-154 PROGRAMA MAIS MÉDICOS 3.3.90.46.00.00 AUXÍLIO-ALIMENTAÇÃO .................................................................................................... R$ 14.000,00 12040 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 14.000,00 3.3.90.48.00.00 OUTROS AUXÍLIOS FINANCEIROS A PESSOAS FÍSICAS .............................................. R$ 25.200,00 12050 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 25.200,00 PROJETO/ATIVIDADE 14.002 - 10.302.0042.2-163 MANUTENÇÃO DAS ATIVIDADES DO CISCOPAR 3.1.71.70.00.00 RATEIO PELA PARTICIPAÇÃO EM CONSÓRCIO PÚBLICO ........................................... R$ 98.751,03 13520 494 494 / 9 / 2 / 6 / 2 0 Bloco de Custeio das Ações e Serviços Públicos de Saúde ......................... R$ 65.834,04 13530 10193 494 / 9 / 2 / 5 / 2 0 TRANSF SESA CAPS AD III REGIONAL .................................................. R$ 32.916,99 3.3.71.70.00.00 RATEIO PELA PARTICIPAÇÃO EM CONSÓRCIO PÚBLICO ........................................... R$ 63.262,44 13620 494 494 / 9 / 2 / 6 / 2 0 Bloco de Custeio das Ações e Serviços Públicos de Saúde ......................... R$ 42.174,94 13630 10193 494 / 9 / 2 / 5 / 2 0 TRANSF SESA CAPS AD III REGIONAL .................................................. R$ 21.087,50 TOTAL DOS CANCELAMENTOS NO ORÇAMENTO DA ADMINISTRAÇÃO DIRETA ............................. R$ 426.538,46\nII - recursos provenientes de excesso de arrecadação nas seguintes fontes:\na) fonte 10231 - CONVÊNIO ITAIPU Nº 4500060999, no valor de R$ 705.600,00 (setecentos e cinco mil e seiscentos reais);\nb) fonte 10264 - TRANSF SESA INVESTIMENTO PARA O TRANSPORTE SANITÁRIO RES 769/2019, no valor de R$ 170.000,00 (cento e setenta mil reais); e\nc) fonte 10265 - TRANSF SESA INVESTIMENTO PARA AQUISIÇÃO DE EQUIPAMENTOS RES 773/2019, no valor de R$ 130.000,00 (cento e trinta mil reais).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 23 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.480, de 23 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02479",
+   "short": "Lei 2479/2022",
+   "title": "Lei nº 2.479, de 16 de agosto de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2316",
+   "first_law": "lei-2022-02479",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-17",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2316/lei_g_2.479.2022.pdf",
+     "sha256": "184c34d6fdac5bd452cba46efb1abbfc37c07ba3585fbbb882cad529cb85065b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.479, de 16 de agosto de 2022 Altera a legislação que dispõe sobre o Código de Obras e Edificações do Município de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei altera a legislação que dispõe sobre o Código de Obras e Edificações do Município de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A Lei nº 2.368, de 23 de dezembro de 2021, passa a vigorar com as seguintes alterações:\n\"Art. 9º - ...\n...\n§ 2º - O projeto e a documentação necessária serão apresentados de forma digital, no endereço eletrônico disponibilizado pelo Poder Executivo Municipal, específico para esta finalidade.\n...\nANEXO IV TABELA DE ÁREA, ILUMINAÇÃO E VENTILAÇÃO MÍNIMA PARA EDIFICAÇÕES DESTINADAS A HABITAÇÃO ...\nNotas:\n...\n(3) I - Tolerada iluminação e ventilação zenital, ou iluminação e ventilação mecânica, conforme preconiza o artigo 50 desta Lei;\n...\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 16 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.479, de 16 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02477",
+   "short": "Lei 2477/2022",
+   "title": "Lei nº 2.477, de 16 de agosto de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2314",
+   "first_law": "lei-2022-02477",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-17",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2314/lei_g_2.477.2022.pdf",
+     "sha256": "939a0b46a4f894ad923d25cbb8dae1e8cd60135362cd752fcdc00720dec5bd1b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.477, de 16 de agosto de 2022 Autoriza o Executivo municipal a abrir crédito adicional suplementar no orçamento-programa do Município de Toledo, para o exercício de 2022.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei autoriza o Executivo municipal a abrir crédito adicional suplementar no orçamento-programa do Município de Toledo, para o exercício de 2022.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Executivo municipal autorizado a abrir no orçamento-programa do Município de Toledo, para o exercício de 2022, crédito adicional suplementar no valor de R$ 3.505.785,72 (três milhões quinhentos e cinco mil setecentos e oitenta e cinco reais e setenta e dois centavos), mediante a suplementação das seguintes naturezas de despesa e fontes de recurso no orçamento da administração direta:\nPROJETO/ATIVIDADE 04.002 - 28.846.0009.0-036 DESPESAS DE EXERCÍCIOS ANTERIORES 3.3.91.97.00.00 APORTE PARA COBERTURA DO DÉFICIT ATUARIAL DO RPPS ................................... R$ 3.505.785,72 02300 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 1.054.727,59 19460 504 504 / 99 / 99 / 0 / 0 Outros Royalties e Comp Financeiras e Patrimoniais não Previdenciárias .. R$ 2.451.058,13 TOTAL DA SUPLEMENTAÇÃO NO ORÇAMENTO DA ADMINISTRAÇÃO DIRETA ................................ R$ 3.505.785,72\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Para a abertura do crédito de que trata o artigo anterior, serão utilizados os seguintes recursos no orçamento da administração direta:\nI - o cancelamento parcial da seguinte natureza de despesa e fonte de recurso:\nPROJETO/ATIVIDADE 13.003 - 26.782.0036.1-139 MELHORIAS NA INFRAESTRUTURA RURAL 4.4.90.51.00.00 OBRAS E INSTALAÇÕES ................................................................................................... R$ 241,85 11120 504 504 / 99 / 99 / 0 / 0 Outros Royalties e Comp Financeiras e Patrimoniais não Previdenciárias .. R$ 241,85 TOTAL DO CANCELAMENTO NO ORÇAMENTO DA ADMINISTRAÇÃO DIRETA .................................. R$ 241,85\nII - recurso proveniente de superávit de exercícios anteriores na fonte 000 - Recursos Ordinários (Livres), no valor de 1.054.727,59 (um milhão cinquenta e quatro mil setecentos e vinte e sete reais e cinquenta e nove centavos); e\nIII - recurso proveniente de transferência financeira na fonte 504 - Outros Royalties e Compensações Financeiras e Patrimoniais não Previdenciárias, no valor de R$ 2.450.816,28 (dois milhões quatrocentos e cinquenta mil oitocentos e dezesseis reais e vinte e oito centavos).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 16 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.477, de 16 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02476",
+   "short": "Lei 2476/2022",
+   "title": "Lei nº 2.476, de 10 de agosto de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2312",
+   "first_law": "lei-2022-02476",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-10",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2312/lei_g_2.476.2022.pdf",
+     "sha256": "fc16d3a79ce552639fbdbe3c92cc6e489d527b24845ac63af99d59ca377c7c17",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.476, de 9 de agosto de 2022 Altera o Plano de Amortização do déficit atuarial do Fundo de Aposentadorias e Pensões dos Servidores Públicos Municipais de Toledo (FAPES), que integra a legislação que dispõe sobre o regime próprio de previdência dos servidores públicos do Município de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei altera o Plano de Amortização do déficit atuarial do Fundo de Aposentadorias e Pensões dos Servidores Públicos Municipais de Toledo (FAPES), que integra a legislação que dispõe sobre o regime próprio de previdência dos servidores públicos do Município de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A Lei nº 1.929, de 4 de maio de 2006, com as modificações procedidas posteriormente, passa a vigorar com as seguintes alterações:\n\"Art. 102 - O déficit atuarial do FAPES, apurado em avaliação atuarial, será amortizado pelo Município de Toledo em 18 (dezoito) anos, a partir do exercício de 2022, mediante a realização de aportes mensais de recursos financeiros ao FAPES, em valor correspondente a 1/12 (um doze avos) da parcela anual definida na Tabela que integra esta Lei.\n§ 1º - O valor anual do aporte de recursos financeiros a ser efetuado pelo Município ao FAPES será definido na avaliação atuarial com periodicidade anual, ficando o Poder Executivo autorizado a estabelecer, anualmente, mediante decreto, a Tabela de Reserva a Amortizar, vedadas a ampliação de prazos e a redução do valor.\n§ 2º - O valor anual dos aportes será reajustado/corrigido, anualmente, pela variação do INPC - Índice Nacional de Preços ao Consumidor, publicado pelo IBGE.\n...\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° - Ficam revogados os §§ 3° e 4° do artigo 102 da Lei n° 1.929, de 4 de maio de 2006.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 9 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.476, de 10 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02474",
+   "short": "Lei 2474/2022",
+   "title": "Lei nº 2.474, de 2 de agosto de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2310",
+   "first_law": "lei-2022-02474",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-03",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2310/lei_g_2.474.2022.pdf",
+     "sha256": "a88cefd0b6b1ddef78f7495a38b63609c3c617a846c9fe1924e646214120fd30",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.474, de 2 de agosto de 2022 Altera a legislação que dispõe sobre a implementação do Programa Municipal de Combate e Prevenção à Dengue.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei altera a legislação que dispõe sobre a implementação do Programa Municipal de Combate e Prevenção à Dengue.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O artigo 4º da Lei \"R\" nº 165, de 28 de dezembro de 2009, passa a vigorar com as seguintes alterações:\n\"Art. 4º - ...\n§ 1º - O Poder Público municipal poderá fazer uso de drones, veículos aéreos não tripulados e controlados remotamente, com o objetivo de realizar a identificação e o controle vetorial, ficando seu uso restrito aos casos de ingresso forçado, conforme disposto no inciso VIII do caput do artigo 2º, ou quando autorizado pelo responsável do imóvel.\n§ 2º - Quando necessário, o Poder Executivo, atendidas as normas da Agência Nacional de Aviação Civil - ANAC, do Departamento de Controle do Espaço Aéreo - DECEA e da Agência Nacional de Telecomunicações - ANATEL, poderá capacitar os servidores de modo a certificá-los para a operação de drones.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 2 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.474, de 2 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02473",
+   "short": "Lei 2473/2022",
+   "title": "Lei nº 2.473, de 2 de agosto de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2309",
+   "first_law": "lei-2022-02473",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-03",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2309/lei_g_2.473.2022.pdf",
+     "sha256": "abfb7adf4fc7b655ca834d5043cc853fe3c52cf0e456b1a31ac6da6aa28c6f45",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.473, de 2 de agosto de 2022 Procede à desafetação e autoriza a transferência aos respectivos possuidores, a justo título, de imóveis destinados pelo Município de Toledo à implementação de metas da política de habitação popular.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei procede à desafetação e autoriza a transferência aos respectivos possuidores, a justo título, de imóveis destinados pelo Município de Toledo à implementação de metas da política de habitação popular.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Ficam desafetados de bens de uso especial (institucional) para bens de uso dominical os seguintes imóveis, destinados pelo Município de Toledo à implementação de metas da política de habitação popular:\nI - situados no Loteamento Jardim Heloísa, na cidade de Toledo:\na) lote urbano nº 10 da quadra nº 82, com área de 250,35m² (duzentos e cinquenta metros e trinta e cinco decímetros quadrados), Matrícula nº 38.484 do 1º Serviço de Registro de Imóveis desta Comarca;\nb) lotes urbanos nºs 20, 30, 40, 50, 60, 70, 80, 164, 174, 184, 194, 204, 214 e 224 da quadra nº 82, com área de 250,00m² (duzentos e cinquenta metros quadrados) cada, Matrículas nºs 38.485, 38.486, 38.487, 38.488, 38.489, 38.490, 38.491, 38.494, 38.495, 38.496, 38.497, 38.498, 38.499 e 38.500 do 1º Serviço de Registro de Imóveis desta Comarca, respectivamente;\nc) lotes urbanos nºs 117 e 154 da quadra nº 82, com área de 300,00m² (trezentos metros quadrados) cada, Matrículas nºs 38.492 e 38.493 do 1º Serviço de Registro de Imóveis desta Comarca, respectivamente;\nd) lote urbano nº 235 da quadra nº 82, com área de 250,30m² (duzentos e cinquenta metros e trinta decímetros quadrados), Matrícula nº 38.501 do 1º Serviço de Registro de Imóveis desta Comarca; e\ne) lote urbano nº 10 da quadra nº 83, com área de 280,97m² (duzentos e oitenta metros e noventa e sete decímetros quadrados), Matrícula nº 38.431 do 1º Serviço de Registro de Imóveis desta Comarca;\nII - situados no Loteamento Jardim São João, na cidade de Toledo:\na) lote urbano nº 353 da quadra nº 681, com área de 350,00m² (trezentos e cinquenta metros quadrados), Matrícula nº 34.782 do 1º Serviço de Registro de Imóveis desta Comarca; e\nb) lote urbano nº 416 da quadra nº 681, com área de 345,00m² (trezentos e quarenta e cinco metros quadrados), Matrícula nº 34.785 do 1º Serviço de Registro de Imóveis desta Comarca; e\nIII - situados no Loteamento Jardim Laranjeiras, na cidade de Toledo:\nlotes urbanos nºs 6, 7, 8, 9, 10 e 11 da quadra nº 738, com área total de 2.232,00m² (dois mil duzentos e trinta e dois metros quadrados), Matrícula nº 24.213 do 1º Serviço de Registro de Imóveis desta Comarca.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Fica, também, o Município de Toledo autorizado a outorgar a competente escritura pública de venda e compra dos imóveis discriminados nos incisos e alíneas do artigo 2º desta Lei aos respectivos possuidores, a justo título, que comprovem o atendimento dos requisitos estabelecidos no Termo de Compromisso de Ajustamento de Conduta nº 04/2021, firmado em 27 de outubro de 2021, entre o Executivo municipal e a 4ª Promotoria de Justiça da Comarca de Toledo (Promotoria de Proteção ao Patrimônio Público).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 2 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.473, de 2 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02471",
+   "short": "Lei 2471/2022",
+   "title": "Lei nº 2.471, de 2 de agosto de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2307",
+   "first_law": "lei-2022-02471",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-03",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2307/lei_g_2.471.2022.pdf",
+     "sha256": "c266b8ffbdac99795f4ded819cedaf98789fd6ff90fd99570340de7bcea10ee1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.471, de 2 de agosto de 2022 Autoriza o Executivo municipal a abrir créditos adicionais suplementar e especial no orçamento-programa do Município de Toledo, para o exercício de 2022.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei autoriza o Executivo municipal a abrir créditos adicionais suplementar e especial no orçamento-programa do Município de Toledo, para o exercício de 2022.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Executivo municipal autorizado a abrir no orçamento-programa do Município de Toledo, para o exercício de 2022:\nI - crédito adicional suplementar no valor de R$ 393.553,34 (trezentos e noventa e três mil quinhentos e cinquenta e três reais e trinta e quatro centavos), mediante a suplementação das seguintes naturezas de despesa e fontes de recurso no orçamento da administração direta:\nPROJETO/ATIVIDADE 03.002 - 08.244.0006.2-018 ATIVIDADES DA COZINHA SOCIAL E RESTAURANTES POPULARES 3.3.90.30.00.00 MATERIAL DE CONSUMO ................................................................................................. R$ 11.020,20 01180 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 11.020,20 PROJETO/ATIVIDADE 03.003 -04.122.0007.2-021 ATIV. DEPTO PATRIMÔNIO E SERV. GERAIS 3.3.90.30.00.00 MATERIAL DE CONSUMO ................................................................................................. R$ 382.521,14 01500 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 382.521,14 PROJETO/ATIVIDADE 04.002 - 28.846.0009.0-034 DEVOLUÇÃO/RESTITUIÇÃO DE SALDOS DE CONVÊNIOS E CONGÊNERES, RECEITAS TRIBUTÁRIAS E CONTRIBUIÇÕES MUNICIPAIS 3.3.90.93.00.00 INDENIZAÇÕES E RESTITUIÇÕES ................................................................................... R$ 12,00 19480 10187 1006 / 3 / 99 / 1 / 2 CONV ITAIPU - IMPLANTAÇÃO DE MORADIAS POPULARES ............. R$ 12,00 TOTAL DA SUPLEMENTAÇÃO NO ORÇAMENTO DA ADMINISTRAÇÃO DIRETA ................................ R$ 393.553,34\nII - crédito adicional especial no valor de R$ 181.817,20 (cento e oitenta e um mil oitocentos e dezessete reais e vinte centavos), mediante a suplementação das seguintes naturezas de despesa e fontes de recurso no orçamento da administração direta:\nPROJETO/ATIVIDADE 11.003 - 22.661.0028.2-111 ATIVIDADES DO DEPTO DE INDÚSTRIA E COMÉRCIO 3.3.90.35.00.00 SERVIÇOS DE CONSULTORIA .......................................................................................... R$ 70.000,00 09381 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 70.000,00 PROJETO/ATIVIDADE 13.003 - 20.608.0031.2-138 FOMENTO DAS ATIVIDADES DAS UNIDADES PRODUTIVAS RURAIS - INFRAESTRUTURA 3.3.90.34.00.00 OUTRAS DESPESAS DE PESSOAL DECOR DE CONTRATOS DE TERCEIRIZAÇÃO .. R$ 111.817,20 11091 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 111.817,20 TOTAL DA INCLUSÃO NO ORÇAMENTO DA ADMINISTRAÇÃO DIRETA .............................................. R$ 181.817,20\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Para a abertura dos créditos de que trata o artigo anterior, serão utilizados os seguintes recursos no orçamento da administração direta:\nI - os cancelamentos parciais das seguintes naturezas de despesa e fontes de recurso:\nPROJETO/ATIVIDADE 03.003 - 04.122.0007.1-020 CONSTRUÇÃO, AMPLIAÇÃO E REFORMA DOS PRÉDIOS PRÓPRIOS 4.4.90.51.00.00 OBRAS E INSTALAÇÕES ................................................................................................... R$ 382.521,14 01400 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 382.521,14 PROJETO/ATIVIDADE 05.005 - 16.482.0012.1-044 IMPLANTAÇÃO DE UNIDADES HABITACIONAIS 4.4.90.51.00.00 OBRAS E INSTALAÇÕES ................................................................................................... R$ 12,00 03100 10187 1006 / 3 / 99 / 1 / 2 CONV ITAIPU - IMPLANTAÇÃO DE MORADIAS POPULARES ............. R$ 12,00 PROJETO/ATIVIDADE 07.001 - 14.244.0015.2-058 GESTÃO DAS POLÍTICAS PÚBLICAS DE DESENVOLVIMENTO HUMANO 4.4.90.52.00.00 EQUIPAMENTOS E MATERIAL PERMANENTE ................................................................ R$ 5.000,00 04020 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 5.000,00 PROJETO/ATIVIDADE 07.003 - 14.244.0019.2-062 FORTALECIMENTO DA REDE DE POLÍTICAS PARA MULHERES 3.3.90.34.00.00 OUTRAS DESPESAS DE PESSOAL DECORR DE CONTRATOS DE TERCEIRIZAÇÃO R$ 6.020,20 04320 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 6.020,20 PROJETO/ATIVIDADE 11.003 - 22.691.0028.2-114 APOIO E INCENTIVOS PARA O DESENVOLVIMENTO ECONÔMICO 3.3.90.32.00.00 MATERIAL, BEM OU SERVIÇO PARA DISTRIBUIÇÃO GRATUITA ................................. R$ 70.000,00 09490 000 0 / 1 / 7 / 0 / 0 Recursos Ordinários (Livres) ................................................................................ R$ 70.000,00 TOTAL DOS CANCELAMENTOS NO ORÇAMENTO DA ADMINISTRAÇÃO DIRETA ............................. R$ 463.553,34\nII - recurso proveniente de superávit de exercícios anteriores na fonte 000 - Recursos Ordinários (Livres), no valor de 111.817,20 (cento e onze mil oitocentos e dezessete reais e vinte centavos).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 2 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.471, de 2 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02470",
+   "short": "Lei 2470/2022",
+   "title": "Lei nº 2.470, de 1 de agosto de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2306",
+   "first_law": "lei-2022-02470",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-02",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2306/lei_g_2.470.2022.pdf",
+     "sha256": "23c76c79fd4204c3fd36a120188daa0730e5b1b7ca918d4f838f39b3bc5a0d98",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.470, de 1º de agosto de 2022 Institui o Programa \"Adote um Espaço Público\" no âmbito do Município de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei institui o Programa \"Adote um Espaço Público\" no âmbito do Município de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica instituído o Programa \"Adote um Espaço Público\", consistente na adoção de praças, bosques, áreas verdes, hortos e demais espaços públicos do Município de Toledo por pessoas jurídicas de direito privado ou por pessoas físicas, visando ao estabelecimento de formas alternativas de cooperação para manutenção, conservação, zelo e embelezamento daqueles espaços públicos, tendo por objetivos específicos:\nI - promover a participação da sociedade nos cuidados e na manutenção das praças, bosques, áreas verdes, hortos e demais espaços públicos do Município de Toledo, em conjunto com o Poder Público municipal;\nII - incentivar a população a frequentar as praças, bosques, áreas verdes, hortos e demais espaços públicos, considerando o zelo por tais espaços como de responsabilidade concorrente da administração municipal;\nIII - incentivar o uso dos espaços públicos mencionados neste artigo por associações desportivas, de lazer e culturais, principalmente na área de sua abrangência; e\nIV - propiciar que grupos organizados da população elaborem projetos para utilização de praças, bosques, áreas verdes, hortos e demais espaços públicos que atinjam as diversas faixas etárias e atendam necessidades especiais da população.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Podem participar do Programa instituído por esta Lei quaisquer pessoas jurídicas de direito privado, legalmente constituídas e com sede no Município de Toledo, ou pessoas físicas que manifestem tal interesse, mediante a apresentação ao Município de proposta de adoção de determinada praça, bosque, área verde, horto ou outro espaço público e do respectivo projeto a ser nele executado.\n§ 1º - A seleção da pessoa jurídica ou física para participar do Programa caberá a uma Comissão constituída por um representante de cada uma das seguintes Secretarias municipais:\nI - da Administração;\nII - do Planejamento, Habitação e Urbanismo;\nIII - do Desenvolvimento Ambiental e Saneamento;\nIV - da Infraestrutura Rural e Urbana e de Serviços Públicos; e\nV - do Agronegócio, de Inovação, Turismo e Desenvolvimento Econômico.\n§ 2º - Havendo mais de uma proposta de adoção ou de projeto para um mesmo espaço público, a Comissão referida no § 1º aprovará aquela que melhor atender o interesse público e social.\n§ 3º - Não serão admitidas propostas de adoção que possam acarretar restrição de acesso ao espaço a ser adotado ou que impliquem em alteração de sua destinação ou uso.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Caberá à Secretaria do Planejamento, Habitação e Urbanismo do Município a análise, a adequação e a aprovação dos projetos de urbanização ou de reformas em espaços públicos, apresentados em consonância com o Programa instituído por esta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - A adoção de uma praça, bosque, área verde, horto ou outro espaço público pode-se destinar à:\nI - urbanização do espaço público adotado, de acordo com projeto elaborado ou aprovado pelo setor competente do Município;\nII - construção de equipamento de lazer, de acordo com projeto elaborado ou aprovado pelo órgão competente do Município;\nIII - conservação e manutenção do espaço adotado; e\nIV - realização de atividades culturais, educacionais, esportivas ou de lazer, de acordo com o projeto apresentado e aprovado.\nParágrafo único - Os serviços de replantio e poda de árvores, de corte de grama e de manutenção de iluminação nos espaços adotados, quando assumidos pelo adotante, deverão ser por ele executados mediante orientação técnica do Executivo municipal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - A formalização da adoção de uma praça, bosque, área verde, horto ou outro espaço público por pessoa jurídica de direito privado ou por pessoa física dar-se-á mediante a assinatura do competente Termo de Cooperação, no qual serão estabelecidos o prazo da cooperação, as obrigações assumidas pelo adotante e a forma de seu controle e fiscalização por parte do Executivo municipal.\nParágrafo único - Quando o interessado na adoção for pessoa jurídica, a formalização da cooperação prevista no caput deste artigo estará condicionada à comprovação de sua regularidade fiscal e previdenciária, mediante a apresentação de certidões negativas municipal, estadual e federal, do INSS e do FGTS.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - A adoção de espaços públicos através do Programa instituído por esta Lei operar-se-á sem prejuízo da função do Poder Executivo de administrar os próprios e logradouros públicos.\n§ 1º - As entidades que adotarem os pontos de ônibus poderão neles explorar publicidade, por meio de equipamento previamente aprovado pela Comissão, podendo personalizar a totalidade do ponto, ficando isentas do pagamento de taxas de publicidade e propaganda enquanto durar o período de adoção.\n§ 2º - É vedada propaganda de:\nI - cunho político;\nII - fumo e seus derivados;\nIII - jogos de azar;\nIV - armas, munição e explosivos;\nV - bebidas alcoólicas;\nVI - produtos cujos componentes possam causar dependência física ou psíquica, ainda que por utilização indevida;\nVII - fogos de estampido e de artifício, exceto aqueles que, pelo seu reduzido potencial, sejam incapazes de provocar qualquer dano físico em caso de utilização indevida; ou\nVIII - revistas e publicações contendo material impróprio ou inadequado para crianças e adolescentes.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Após a assinatura do Termo de Cooperação mencionado no artigo 6º desta Lei, o adotante ficará autorizado a afixar no espaço adotado placas padronizadas alusivas à sua participação no Programa \"Adote um Espaço Público\", conforme quantitativo e critérios definidos naquele Termo.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - Os demais procedimentos e requisitos específicos a serem atendidos para a operacionalização do Programa \"Adote um Espaço Público\" serão regulamentados pelo Poder Executivo municipal.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - O Poder Executivo regulamentará esta Lei no prazo de até 120 (cento e vinte) dias, contados da data de sua publicação.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - Ficam revogadas a Lei \"R\" nº 56, de 6 de maio de 2014, e a Lei \"R\" nº 84, de 5 de setembro de 2018.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 1º de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.470, de 1 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02469",
+   "short": "Lei 2469/2022",
+   "title": "Lei nº 2.469, de 25 de julho de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2305",
+   "first_law": "lei-2022-02469",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-26",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2305/lei_g_2.469.2022.pdf",
+     "sha256": "3972b8cf31c8ae2f16aa941ebc6a45d8fdd2fcb5836576d77c5df1511bd90919",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.469, de 25 de julho de 2022 Institui o Programa \"Toledoé+Comunidade!\", visando à concessão de apoio à execução de reformas e melhorias em centros comunitários.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei institui o Programa \"Toledoé+Comunidade!\", visando à concessão de apoio à execução de reformas e melhorias em centros comunitários.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica instituído o Programa \"Toledoé+Comunidade!\", com o objetivo de viabilizar o repasse de materiais de construção diversos, hidráulicos e elétricos para a execução de pequenas reformas e melhorias em imóveis cedidos em permissão de uso a Associações de Moradores, para o funcionamento de centros comunitários.\n§ 1º - A execução e o custeio dos serviços necessários à realização das reformas e melhorias nos centros comunitários serão de responsabilidade das respectivas Associações de Moradores, mediante o acompanhamento e a fiscalização de profissional da área de engenharia designado pelo Município.\n§ 2º - O Programa de que trata o caput deste artigo não abrange o repasse e a aplicação de materiais para a ampliação dos centros comunitários.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O quantitativo de centros comunitários a serem beneficiados mediante o repasse de materiais através do Programa instituído por esta Lei está assim definido:\nI - até 10 (dez) centros, no ano de 2022;\nII - até 30 (trinta) centros, em 2023; e\nIII - até 30 (trinta) centros, em 2024.\nParágrafo único - O valor limite de materiais a serem repassados a cada entidade será o correspondente a 100 URTs (cem Unidades de Referência de Toledo).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Poderão beneficiar-se do Programa instituído por esta Lei as Associações que possuam:\nI - inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ) em situação regular;\nII - diretoria regularmente constituída e em efetivo exercício; e\nIII - permissão de uso de imóvel integrante do patrimônio público municipal.\n§ 1º - A Associação de Moradores interessada em participar do Programa \"Toledoé+Comunidade!\" deverá formalizar o seu pedido no Setor de Protocolo do Município, especificando a intervenção (reforma ou melhoria) necessária no respectivo centro comunitário.\n§ 2º - O atendimento das Associações dar-se-á de acordo com a ordem cronológica dos protocolos, observado o cronograma definido no caput do artigo 3º desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - As solicitações de materiais através do Programa objeto desta Lei serão analisadas por Comissão específica composta por um representante de cada um dos seguintes órgãos:\nI - Gabinete do Prefeito;\nII - Secretaria de Infraestrutura Rural e Urbana e de Serviços Públicos; e\nIII - Secretaria do Planejamento, Habitação e Urbanismo.\n§ 1º - Caberá à Comissão referida no caput deste artigo definir o quantitativo e as espécies de materiais necessários para a execução das reformas indicadas pelas Associações.\n§ 2º - Somente será autorizado o repasse de materiais constantes em registro de preços do Município.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - A não aplicação dos materiais nas finalidades a que se destinam implicará a obrigatoriedade de restituição do valor a eles correspondente, devidamente corrigido, pela respectiva Associação de Moradores aos cofres públicos municipais.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - As despesas para a execução do Programa instituído por esta Lei correrão à conta de dotação orçamentária do Gabinete do Prefeito.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 25 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.469, de 25 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02465",
+   "short": "Lei 2465/2022",
+   "title": "Lei nº 2.465, de 12 de julho de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2301",
+   "first_law": "lei-2022-02465",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-12",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2301/lei_g_2.465.2022.pdf",
+     "sha256": "40a808bdaf5e3f284a799d26ba68f835df1b2ec93943eda8e93e941ebfacc918",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.465, de 12 de julho de 2022 Institui o \"Programa Prata da Casa\" no Município de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei institui o \"Programa Prata da Casa\" no Município de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica instituído o \"Programa Prata da Casa\", que visa a incentivar a apresentação de grupos, bandas, cantores ou instrumentistas locais na abertura de eventos musicais que contenham financiamento público municipal.\n§ 1º - O incentivo objetiva garantir, sempre que possível, a apresentação desses artistas em eventos musicais que contenham financiamento público municipal.\n§ 2º - Consideram-se grupos, bandas, cantores ou instrumentistas locais aqueles residentes no Município; no caso de pluralidade de componentes, aquela coletividade que contemple a maioria de integrantes que no município tenha sua residência.\n§ 3º - Equipara-se ao financiamento público, para fins desta Lei, toda e qualquer disponibilização gratuita de espaços públicos, suporte físico, estrutural, de pessoal ou de outra natureza, emanada do poder público municipal, destinada à realização do evento principal.\n§ 4° - As apresentações dos grupos, bandas, cantores ou instrumentistas locais serão do mesmo gênero do evento principal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O cadastramento e o critério de escolha dos artistas locais são de responsabilidade do Poder Executivo Municipal, podendo este realizar o chamamento público.\nParágrafo único - Nas apresentações haverá rotatividade dos artistas compreendidos nesta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 12 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.465, de 12 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02464",
+   "short": "Lei 2464/2022",
+   "title": "Lei nº 2.464, de 11 de julho de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2300",
+   "first_law": "lei-2022-02464",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-12",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2300/lei_g_2.464.2022.pdf",
+     "sha256": "a38f2dcded61a9800da40713953038fe454eb75382733519bbfbbb5b9197b25b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.464, de 11 de julho de 2022 Declara de utilidade pública municipal o Rotary Club Toledo Pioneiro.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei declara de utilidade pública municipal o Rotary Club Toledo Pioneiro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica declarado de utilidade pública o Rotary Club Toledo Pioneiro, situado na Rua Erechim, nº 431, no Jardim Porto Alegre, CEP 85.900-970, entidade civil de direito privado, sem fins lucrativos, inscrito no CNPJ sob nº 20.886.598/0001-75, com sede e foro no Município e Comarca de Toledo, Estado do Paraná.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 11 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.464, de 11 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02463",
+   "short": "Lei 2463/2022",
+   "title": "Lei nº 2.463, de 11 de julho de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2299",
+   "first_law": "lei-2022-02463",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-12",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2299/lei_g_2.463.2022.pdf",
+     "sha256": "93d45fbf36b33836ff50af4cb05c4a609a97ddc54e936132036c4e784974c48a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.463, de 11 de julho de 2022 Institui o Dia Municipal dos Colecionadores, Atiradores e Caçadores (CACs).\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei institui o Dia Municipal dos Colecionadores, Atiradores e Caçadores (CACs).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica instituído o Dia Municipal dos Colecionadores, Atiradores e Caçadores (CACs), a ser comemorado, anualmente, em 2 de julho.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 11 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.463, de 11 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02462",
+   "short": "Lei 2462/2022",
+   "title": "Lei nº 2.462, de 8 de julho de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2297",
+   "first_law": "lei-2022-02462",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-11",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2297/lei_g_2.462.2022.pdf",
+     "sha256": "4614091b1f8720b0bdbf4cc29c9434856fadd44513322605ea73a948db6cb5c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.462, de 8 de julho de 2022 Altera a legislação que dispõe sobre a criação dos empregos públicos de Agente Comunitário de Saúde e de Agente de Combate às Endemias no Município de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei altera a legislação que dispõe sobre a criação dos empregos públicos de Agente Comunitário de Saúde e de Agente de Combate às Endemias no Município de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Os Anexos I e II da Lei \"R\" nº 1, de 7 de janeiro de 2010, com as modificações posteriormente procedidas, passam a vigorar com as alterações constantes dos que acompanham este diploma legal.\nParágrafo único - As alterações procedidas nos Anexos a que se refere o caput deste artigo implicam:\nI - no Anexo I, a criação de:\na) mais 70 (setenta) vagas do emprego público de Agente Comunitário de Saúde; e\nb) mais 50 (cinquenta) vagas do emprego público de Agente de Combate às Endemias; e\nII - no Anexo II, a fixação do novo piso salarial dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias do Município em valor correspondente a 2 (dois) salários mínimos nacionais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 8 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.462, de 8 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02461",
+   "short": "Lei 2461/2022",
+   "title": "Lei nº 2.461, de 5 de julho de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2296",
+   "first_law": "lei-2022-02461",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-06",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2296/lei_g_2.461.2022.pdf",
+     "sha256": "10bbdf921e01c2ef3fc82527df83a8bd2329b142208cce02c6ee5f9f6712448f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.461, de 5 de julho de 2022 Concede o Título de Cidadão Honorário do Município de Toledo a Otacílio Ananias Moreno.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei outorga honraria a pessoa a quem se reconhece a relevância de serviços prestados ao povo de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica concedido o Título de Cidadão Honorário de Toledo a Otacílio Ananias Moreno, em reconhecimento e gratidão por sua atuação no processo de colonização e por sua contribuição para o desenvolvimento do Município de Toledo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 5 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.461, de 5 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02460",
+   "short": "Lei 2460/2022",
+   "title": "Lei nº 2.460, de 5 de julho de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2295",
+   "first_law": "lei-2022-02460",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-06",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2295/lei_g_2.460.2022.pdf",
+     "sha256": "a6ec9eeb09575fe063859963e8ffbe68e53cccc98e77f2d167e1a41941780bd8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.460, de 5 de julho de 2022 Autoriza o Município de Toledo a repassar, através do Fundo Municipal dos Direitos da Criança e do Adolescente, recursos financeiros a Organizações da Sociedade Civil, sem fins lucrativos, que atendem crianças e adolescentes no Município de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei autoriza o Município de Toledo a repassar, através do Fundo Municipal dos Direitos da Criança e do Adolescente, recursos financeiros a Organizações da Sociedade Civil - OSC´s, sem fins lucrativos, que atendem crianças e adolescentes no Município de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Município de Toledo autorizado a transferir, no ano de 2022, através do Fundo Municipal dos Direitos da Criança e do Adolescente, os seguintes valores a entidades:\nI - à Ação Social São Vicente de Paulo: R$ 338.643,84 (trezentos e trinta e oito mil seiscentos e quarenta e três reais e oitenta e quatro centavos);\nII - à Associação de Pais e Amigos dos Excepcionais de Toledo - APAE:\nR$ 95.800,56 (noventa e cinco mil oitocentos reais e cinquenta e seis centavos);\nIII - ao Centro Social e Educacional Aldeia Infantil Betesda: R$ 133.675,20 (cento e trinta e três mil seiscentos e setenta e cinco reais e vinte centavos);\nIV - ao Centro Assistencial da Diocese de Toledo - Casa de Maria: R$ 501.282,00 (quinhentos e um mil duzentos e oitenta e dois reais);\nV - ao Centro Beneficente de Educação Infantil \"Ledi Maas Lions\": R$ 180.461,52 (cento e oitenta mil quatrocentos e sessenta e um reais e cinquenta e dois centavos); e\nVI - à Associação Beneficente de Saúde do Oeste do Paraná - HOESP:\nR$ 49.571,22 (quarenta e nove mil quinhentos e setenta e um reais e vinte e dois centavos).\n§ 1º - Os auxílios financeiros de que tratam os incisos do caput deste artigo destinam-se ao pagamento de projetos e atividades nas áreas de Assistência Social, Educação, Saúde, Cultura, Esporte e Lazer, destinados às despesas de custeio e de capital, objetivando o atendimento de crianças e adolescentes pelas OSC´s neles referidas.\n§ 2º - Os programas e projetos a serem desenvolvidos pelas OSC´s deverão estar devidamente registrados no Conselho Municipal dos Direitos da Criança e do Adolescente (CMDCA) e com os respectivos Planos de Trabalho aprovados pelo Gestor do Fundo Municipal dos Direitos da Criança e do Adolescente (FMDCA), em observância ao Edital de Chamamento Público nº 007/2022 e a partilha estabelecida pelo CMDCA.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - As exigências a serem atendidas pelas OSC´s para a obtenção de recursos oriundos da Campanha \"Tributo à Cidadania - Pacto pela Criança\" são as estabelecidas através de regulamentações da Lei Federal que estabelece o regime jurídico das parcerias entre a administração pública e as organizações da sociedade civil (Lei nº 13.019/2014, alterada pela Lei nº 13.204/2015), do Estatuto da Criança e do Adolescente, do Tribunal de Contas do Estado do Paraná e da Controladoria de Controle Interno do Município, mediante assinatura de Termo de Fomento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A não aplicação dos auxílios financeiros de que trata a presente Lei no atendimento das finalidades previstas nos respectivos Planos de Trabalho, implicará a obrigatoriedade de restituição do valor, devidamente corrigido, pela OSC aos cofres públicos municipais, além de ficar impedida de receber novo auxílio sob o mesmo título.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 5 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.460, de 5 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02459",
+   "short": "Lei 2459/2022",
+   "title": "Lei nº 2.459, de 4 de julho de 2022",
+   "url": "https://sapl.toledo.pr.leg.br/norma/2293",
+   "first_law": "lei-2022-02459",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-04",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2022/2293/lei_g_2.459.2022.pdf",
+     "sha256": "f989acfa30c08c5708de500eae80311c399bdeedabc912bbd0001b17747f88ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.459, de 4 de julho de 2022 Autoriza o Poder Executivo a instituir o Programa Agente Mirim no Município de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei autoriza o Poder Executivo a instituir o Programa Agente Mirim no Município de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Poder Executivo autorizado a instituir o Programa Agente Mirim, com o objetivo de promover a conscientização, prevenção e combate aos vetores da Chikungunya, Dengue, Febre Amarela e Zika.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - As atividades do Programa Agente Mirim serão desenvolvidas por meio da Secretaria da Educação e da Secretaria da Saúde, as quais integrarão o Calendário Oficial Escolar e a Agenda de Eventos do Município.\n§ 1º - As atividades serão executadas por meio de campanhas educativas e de comunicação social destinadas ao combate dos vetores das doenças, com o objetivo de mobilizar o poder público e promover a participação dos munícipes.\n§ 2º - As atividades do Programa nas escolas serão realizadas mensalmente, na última sexta-feira de cada mês, e anualmente, durante toda a semana que antecede o Dia Nacional de Combate ao Dengue.\n§ 3º - O Poder Executivo fornecerá os materiais educativos necessários para a efetivação do Programa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Nas escolas, o Programa Agente Mirim envolverá atividades complementares, as quais serão destinadas aos alunos da Educação Básica, da Educação Infantil e do Ensino Fundamental.\n§ 1º - Visando a conscientizar e a alertar os alunos da rede de ensino pública e privada, as atividades complementares devem incluir ações informativas, educativas, palestras, rodas de conversa, oficinas, atividades lúdicas, gincanas, entre outras, sobre a importância de combater os vetores das doenças.\n§ 2º - As atividades desenvolvidas pelos alunos por meio do Programa serão apresentadas durante a semana que antecede o Dia Nacional de Combate ao Dengue.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - A Secretaria da Educação e a Secretaria da Saúde elaborarão o Regimento Interno do Programa Agente Mirim, o qual definirá os conteúdos didáticos, cronogramas e cargas horárias das atividades a serem ministradas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Para a implantação do Programa Agente Mirim, o Poder Executivo poderá realizar convênios e/ou parceiras com instituições educacionais públicas ou privadas e, ainda, com empresas da iniciativa privada, visando à promoção de atividades, eventos socioeducativos e campanhas municipais.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta Lei entra em vigor na sua data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 4 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.459, de 4 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
