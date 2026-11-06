@@ -1,0 +1,533 @@
+{
+ "country": {
+  "code": "BR-PR-TOLEDO",
+  "name": "Toledo",
+  "slug": "brazil-toledo-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Toledo (SAPL)",
+   "email": "sapl@toledo.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Toledo, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.toledo.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Toledo, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.toledo.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Toledo, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.toledo.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "8 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2014-02170": {
+   "label": "Lei nº 2.170, de 15 de maio de 2014",
+   "title": "ALTERA A LEGISLAÇÃO QUE DISPÕE SOBRE O PLANO DE CARGOS, CARREIRAS E REMUNERAÇÃO PARA OS PROFISSIONAIS DO QUADRO DO MAGISTÉRIO PÚBLICO MUNICIPAL DE TOLEDO",
+   "kind": "law",
+   "enacted": "2014-05-15",
+   "published": "2014-05-16",
+   "url": "https://sapl.toledo.pr.leg.br/norma/82",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02169": {
+   "label": "Lei nº 2.169, de 15 de maio de 2014",
+   "title": "ALTERA A LEGISLAÇÃO QUE DISPÕE SOBRE O PLANO DE CARGOS E VENCIMENTOS PARA OS SERVIDORES PÚBLICOS MUNICIPAIS DE TOLEDO.",
+   "kind": "law",
+   "enacted": "2014-05-15",
+   "published": "2014-05-20",
+   "url": "https://sapl.toledo.pr.leg.br/norma/81",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02168": {
+   "label": "Lei nº 2.168, de 29 de abril de 2014",
+   "title": "ALTERA A LEGISLAÇÃO QUE DISPÕE SOBRE O SERVIÇO DE INSPEÇÃO MUNICIPAL &#8211; PRODUTOS DE ORIGEM ANIMAL (SIM/POA), NO MUNICÍPIO DE TOLEDO.",
+   "kind": "law",
+   "enacted": "2014-04-29",
+   "published": "2014-05-05",
+   "url": "https://sapl.toledo.pr.leg.br/norma/68",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02167": {
+   "label": "Lei nº 2.167, de 23 de abril de 2014",
+   "title": "ALTERA A LEGISLAÇÃO QUE DISPÕE SOBRE O CONSELHO MUNICIPAL DE PROTEÇÃO E DEFESA DOS DIREITOS DOS ANIMAIS - CMPDA.",
+   "kind": "law",
+   "enacted": "2014-04-23",
+   "published": "2014-04-24",
+   "url": "https://sapl.toledo.pr.leg.br/norma/62",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02166": {
+   "label": "Lei nº 2.166, de 16 de abril de 2014",
+   "title": "DISPÕE SOBRE A REVOGAÇÃO DA LEI Nº 1.618/1991.",
+   "kind": "law",
+   "enacted": "2014-04-16",
+   "published": "2014-04-22",
+   "url": "https://sapl.toledo.pr.leg.br/norma/70",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02165": {
+   "label": "Lei nº 2.165, de 11 de março de 2014",
+   "title": "ALTERA A LEGISLAÇÃO QUE DISPÕE SOBRE O CONSELHO MUNICIPAL DE MOBILIDADE URBANA E TRANSPORTE DE TOLEDO (COMMUTO).",
+   "kind": "law",
+   "enacted": "2014-03-11",
+   "published": "2014-03-14",
+   "url": "https://sapl.toledo.pr.leg.br/norma/24",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02119": {
+   "label": "Lei nº 2.119, de 18 de janeiro de 2013",
+   "title": "DISPÕE SOBRE COMPETÊNCIAS E RESPONSABILIDADE DOS TITULARES DE SECRETARIAS E ASSESSORIAS MUNICIPAIS.",
+   "kind": "law",
+   "enacted": "2013-01-18",
+   "published": "2013-01-22",
+   "url": "https://sapl.toledo.pr.leg.br/norma/331",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2009-02008": {
+   "label": "Lei nº 2.008, de 14 de setembro de 2009",
+   "title": "Acrescenta dispositivo ao Código Tributário do Município de Toledo.",
+   "kind": "law",
+   "enacted": "2009-09-14",
+   "published": "2009-09-16",
+   "url": "https://sapl.toledo.pr.leg.br/norma/1451",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2014-02170",
+   "short": "Lei 2170/2014",
+   "title": "Lei nº 2.170, de 15 de maio de 2014",
+   "url": "https://sapl.toledo.pr.leg.br/norma/82",
+   "first_law": "lei-2014-02170",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-16",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2014/82/82_texto_integral.pdf",
+     "sha256": "12acf81f2a40591d52231ab85d3d8db2ffac8b1ef7ce5096b4a229eaff14ee20",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.170, de 15 de maio de 2014 Altera a legislação que dispõe sobre o Plano de Cargos, Carreiras e Remuneração para os profissionais do quadro do magistério público municipal de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei altera a legislação que dispõe sobre o Plano de Cargos, Carreiras e Remuneração para os profissionais do quadro do magistério público municipal de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Anexo I da Lei nº 2.074, de 14 de outubro de 2011, com as modificações posteriormente procedidas, passa a vigorar com as alterações constantes do que acompanha este diploma legal.\nParágrafo único - As alterações procedidas no Anexo a que se refere o caput deste artigo implicam, no Grupo Ocupacional B-8:\nI - a extinção de oitenta e cinco de Professor I;\nII - a criação dos seguintes cargos de provimento efetivo:\na) de mais vinte de Professor II T20;\nb) de mais vinte de Professor II T40;\nc) de mais vinte de Professor de Educação Infantil.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 15 de maio de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.170, de 15 de maio de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02169",
+   "short": "Lei 2169/2014",
+   "title": "Lei nº 2.169, de 15 de maio de 2014",
+   "url": "https://sapl.toledo.pr.leg.br/norma/81",
+   "first_law": "lei-2014-02169",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-20",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2014/81/81_texto_integral.pdf",
+     "sha256": "7efd3003dde6f906e666eb0ba1d73d6742f2663282c46f046a5dcc445e92daa9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.169, de 15 de maio de 2014 Altera a legislação que dispõe sobre o Plano de Cargos e Vencimentos para os servidores públicos municipais de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei altera a legislação que dispõe sobre o Plano de Cargos e Vencimentos para os servidores públicos municipais de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Os Anexos II e III da Lei nº 1.821, de 27 de abril de 1999, com as modificações posteriormente procedidas, passam a vigorar com as alterações constantes dos que acompanham este diploma legal.\n§ 1º - As alterações procedidas nos Anexos a que se refere o caput deste artigo implicam:\nI - a extinção de cinquenta e cinco cargos de provimento efetivo de Médico (I, II e III), com jornada de duas horas diárias e dez horas semanais;\nII - a criação dos seguintes cargos de provimento efetivo:\na) no Grupo Ocupacional A-1: de mais quinze de Assistente em Administração (I, II e III);\nb) no Grupo Ocupacional B-2: de mais dez de Assistente Social (I, II e III);\nc) no Grupo Ocupacional B-3:\n1. de três de Técnico em Conservação e Restauro (I, II e III);\n2. de dois de Museólogo (I, II e III);\n3. de dois de Historiador (I, II e III).\nd) no Grupo Ocupacional B-4: de dois de Técnico em Refrigeração e Climatização (I, II e III);\ne) no Grupo Ocupacional B-5:\n1. de mais vinte de Enfermeiro (I, II e III);\n2. de mais quinze de Médico T6 (I, II e III);\n3. de mais doze de Médico T8-ESF (I, II e III);\n4. de mais cinquenta e cinco de Técnico em Enfermagem (I, II e\nIII);\n5. de mais cinco de Técnico em Higiene Dental (I, II e III);\n6. de mais cinco de Técnico em Radiologia T24 (I, II e III).\nf) no Grupo Ocupacional B-6: de mais um cargo de Engenheiro de Trânsito (I, II e III).\n§ 2º - A descrição e as atribuições das carreiras de Técnico em Conservação e Restauro (I, II e III), de Museólogo (I, II e III), de Historiador (I, II e III) e de Técnico em Refrigeração e Climatização (I, II e III) são as que constam dos respectivos Anexos que acompanham esta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A Lei nº 1.821, de 27 de abril de 1999, passa, também, a vigorar com as seguintes alterações:\n\"Art. 4º-A - ...\n§ 1º -\nXI - para os servidores titulares do cargo de Técnico em Radiologia T24 (I, II e III), que venham a atuar na Unidade de Pronto Atendimento (UPA) \"Dr. José Ivo Alves da Rocha\", o respectivo regime de trabalho de 24 horas semanais poderá, de acordo com a necessidade do serviço e a conveniência da administração, ser prestado pelo regime de 12 x 84 horas.\n...\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 15 de maio de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.169, de 15 de maio de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02168",
+   "short": "Lei 2168/2014",
+   "title": "Lei nº 2.168, de 29 de abril de 2014",
+   "url": "https://sapl.toledo.pr.leg.br/norma/68",
+   "first_law": "lei-2014-02168",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-05-05",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2014/68/68_texto_integral.pdf",
+     "sha256": "14d3e06472533268e11e6850d922db6fb730812f17377b38e65b2bca505a1d69",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.168, de 29 de abril de 2014 Altera a legislação que dispõe sobre o Serviço de Inspeção Municipal - Produtos de Origem Animal (SIM/POA), no Município de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei altera a legislação que dispõe sobre o Serviço de Inspeção Municipal - Produtos de Origem Animal (SIM/POA), no Município de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A Lei nº 1.807, de 2 de dezembro de 1997, passa a vigorar com as seguintes alterações:\n\"Art. 2º - Fica instituído, no âmbito do Município de Toledo, o Serviço de Inspeção Municipal - Produtos de Origem Animal (SIM/POA), vinculado à Secretaria Municipal da Agricultura, Pecuária e Abastecimento, ao qual compete:\nI - ...\na) a implantação, a construção, a ampliação, a reforma e o aparelhamento dos estabelecimentos destinados à obtenção de matéria-prima, industrialização e beneficiamento de produtos de origem animal;\nb) o transporte e distribuição de produtos de origem animal in natura, industrializados ou beneficiados;\nc) a embalagem, a rotulagem e a propaganda de produtos de origem animal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O registro dos estabelecimentos de produtos de origem animal pelo SIM/POA isenta-os de qualquer outro registro.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - A simples designação \"produto\", \"subproduto\", \"mercadoria\" ou \"gênero de origem animal\" significa, para efeito da presente Lei, que se trata de \"produto de origem animal ou suas matérias-primas\".\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Nenhum estabelecimento referido no artigo 5º desta Lei poderá comercializar produtos de origem animal no Município de Toledo, sem estar registrado no SIM/POA e demais serviços oficiais de inspeção.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - ...\nVII - cartão do Cadastro Nacional da Pessoa Jurídica (CNPJ);\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - Satisfeitas as exigências fixadas na presente Lei, o Coordenador do SIM/POA autorizará a expedição do \"Termo de Liberação\", do qual constará o número de registro, nome da firma, classificação do estabelecimento e outras informações necessárias.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15 - ...\nParágrafo único - Entende-se por animais de açougue os bovinos, suínos, bubalinos, caprinos, ovinos, equinos, aves e coelhos.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18 - ...\nII - engenheiro químico ou engenheiro de alimentos do Município de Toledo;\nIII - nutricionista do Município de Toledo.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31 - ...\nI - A: para matadouros ou matadouros frigoríficos de aves e coelhos;\nII - B: para matadouros ou matadouros frigoríficos de bovinos, suínos, caprinos e ovinos;\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32 - ...\nII - nome ou razão social da empresa;\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34 - Os produtos não destinados à alimentação humana devem conter, em seu rótulo, a inscrição \"não comestível\".\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36 - O carimbo de inspeção, a ser utilizado pelos estabelecimentos fiscalizados pelo SIM/POA, deverá ser aposto na cor preta, obedecendo ao seguinte modelo:\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37 - As informações de produtos cujo rótulo não comporte todas as expressões exigidas pela legislação vigente, poderão ser inseridas em embalagens coletivas, como caixas, latas e outras, higiênicas e adequadas ao uso.\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "Art. 39 - Os produtos e matérias-primas de origem animal, procedentes de serviços de inspeção municipal, satisfeitas as exigências da legislação em vigor, podem ser expostos ao consumo em qualquer parte do território municipal ou equivalente ao SISBI, no território nacional.\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "Art. 42 - Os produtos de origem animal oriundos de estabelecimentos com inspeção permanente, excluído o leite a granel, quando em trânsito, devem estar obrigatoriamente acompanhados do \"Certificado Sanitário\", assinado pelo médico veterinário ou técnico responsável pela inspeção.\n"
+      },
+      "art-0044": {
+       "label": "Art. 44",
+       "kind": "article",
+       "text": "Art. 44 - ...\nV - possuir responsável técnico habilitado;\nVI - acatar todas as determinações da inspeção sanitária;\nIX - submeter à reinspeção sanitária, sempre que necessário qualquer matéria-prima ou produto industrializado, antes de sua expedição;\nXII - fornecer à coordenação do SIM/POA, até o décimo dia útil de cada mês subsequente ao vencido, os dados estatísticos de interesse para a avaliação da produção, industrialização e comércio de produtos de origem animal;\n"
+      },
+      "art-0045": {
+       "label": "Art. 45",
+       "kind": "article",
+       "text": "Art. 45 - É proibida a matança de qualquer animal que não tenha permanecido pelo menos doze horas em descanso, jejum e dieta hídrica nas dependências do estabelecimento.\n"
+      },
+      "art-0049": {
+       "label": "Art. 49",
+       "kind": "article",
+       "text": "Art. 49 - ...\n§ 4º - O \"Auto de Infração\", documento que inicia a apuração administrativa das infrações cometidas, deverá ter detalhada a falta cometida, o dispositivo infringido, a natureza do estabelecimento com a respectiva localização e a empresa responsável, devendo ser encaminhado à Coordenação do SIM/POA, para conhecimento e tomada das providências cabíveis.\n"
+      },
+      "art-0052": {
+       "label": "Art. 52",
+       "kind": "article",
+       "text": "Art. 52 - Aos infratores aplicar-se-ão as seguintes multas, conforme enquadramento efetuado pelo Conselho Consultivo do SIM/POA:\nParágrafo único - A critério do Conselho Consultivo do SIM/POA poderão ser enquadrados como infração nos diferentes valores de multas, atos ou procedimentos que não constem das alíneas dos incisos do caput deste artigo, mas que firam as disposições desta Lei ou da legislação pertinente.\n"
+      },
+      "art-0062": {
+       "label": "Art. 62",
+       "kind": "article",
+       "text": "Art. 62 - O SIM/POA divulgará todas as normas relacionadas ao Serviço de Inspeção Municipal no Órgão Oficial Eletrônico do Município.\n...\"\nArt. 3º - Ficam revogados o § 1º do artigo 10, o artigo 11, o inciso XIII do caput e o inciso III do parágrafo único do artigo 32 da Lei nº 1.807, de 2 de dezembro de 1997.\nArt. 4º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 29 de abril de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.168, de 29 de abril de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02167",
+   "short": "Lei 2167/2014",
+   "title": "Lei nº 2.167, de 23 de abril de 2014",
+   "url": "https://sapl.toledo.pr.leg.br/norma/62",
+   "first_law": "lei-2014-02167",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-24",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2014/62/62_texto_integral.pdf",
+     "sha256": "6323e4f7ce333f7bde45fb9066b95393608dd9fe7a94dcd892decabdf750374f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.167, de 23 de abril de 2014 Altera a legislação que dispõe sobre o Conselho Municipal de Proteção e Defesa dos Direitos dos Animais - CMPDA.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei altera a legislação que dispõe sobre o Conselho Municipal de Proteção e Defesa dos Direitos dos Animais - CMPDA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O artigo 4º da Lei nº 2.125, de 4 de abril de 2013, passa a vigorar com as seguintes alterações:\n\"Art. 4º - O CMPDA compor-se-á de 19 (dezenove) membros, com respectivos suplentes, a saber:\n...\nXIV - 01 (um) representante da Guarda Municipal de Toledo;\nXV - 01 (um) representante da Polícia Civil do Estado do Paraná.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 23 de abril de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.167, de 23 de abril de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02166",
+   "short": "Lei 2166/2014",
+   "title": "Lei nº 2.166, de 16 de abril de 2014",
+   "url": "https://sapl.toledo.pr.leg.br/norma/70",
+   "first_law": "lei-2014-02166",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-04-22",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2014/70/70_texto_integral.pdf",
+     "sha256": "329688de71232ffeb4f1ed7e2e9b98d2d2d9beae650deacc85ad16175e2dadb2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.166, de 16 de abril de 2014 Dispõe sobre a revogação da Lei nº 1.618/1991.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei dispõe sobre a revogação da Lei nº 1.618/1991.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica revogada a Lei nº 1.618, de 2 de janeiro de 1991, que cria o Fundo Municipal de Desenvolvimento de Toledo.\nParágrafo único - Fica atribuída ao Secretário da Fazenda do Município a competência para requerer a baixa definitiva do CNPJ e demais inscrições do Fundo de que trata o caput deste artigo perante os órgãos competentes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 16 de abril de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.166, de 16 de abril de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02165",
+   "short": "Lei 2165/2014",
+   "title": "Lei nº 2.165, de 11 de março de 2014",
+   "url": "https://sapl.toledo.pr.leg.br/norma/24",
+   "first_law": "lei-2014-02165",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-03-14",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2014/24/24_texto_integral.pdf",
+     "sha256": "f44889916fb6b9f3e8b79d8c4f6cf8272c537d43a2b73227766f1ec3be5bbe55",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.165, de 11 de março de 2014 Altera a legislação que dispõe sobre o Conselho Municipal de Mobilidade Urbana e Transporte de Toledo - COMMUTO.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei altera a legislação que dispõe sobre o Conselho Municipal de Mobilidade Urbana e Transporte de Toledo - COMMUTO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O artigo 4º da Lei nº 2.146, de 09 de outubro de 2013, passa a vigorar com as seguintes alterações:\n\"Art. 4º - O Conselho Municipal de Mobilidade Urbana e Transporte de Toledo - PR (COMMUTO) será composto por 25 (vinte e cinco) membros titulares e igual número de suplentes, assim distribuídos:\n...\nII - 01 (um) representante da Secretaria Municipal de Habitação e Urbanismo;\nIII - 01 (um) representante da Assessoria Jurídica da Prefeitura de Toledo;\nIV - 01 (um) representante da Secretaria Municipal de Planejamento Estratégico;\n...\nXV - 01 (um) representante do Sindicato de Trabalhadores nos serviços de transporte coletivo;\n...\nXVIII - 01 (um) representante de entidade municipal ligada à defesa das pessoas com deficiência;\n...\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 11 de março de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.165, de 11 de março de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02119",
+   "short": "Lei 2119/2013",
+   "title": "Lei nº 2.119, de 18 de janeiro de 2013",
+   "url": "https://sapl.toledo.pr.leg.br/norma/331",
+   "first_law": "lei-2013-02119",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-01-22",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2013/331/331_texto_integral.pdf",
+     "sha256": "5759526e230ecf861076df2ac0c2e5b0b704ae79ad9158e37b41f8e7beb7613b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.119, de 18 de janeiro de 2013 Dispõe sobre competências e responsabilidade dos titulares de secretarias e assessorias municipais.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei dispõe sobre competências e responsabilidades dos titulares de secretarias e assessorias municipais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica atribuída aos titulares das secretarias e assessorias municipais a competência para, também, ordenarem a realização de despesas públicas pertinentes aos respectivos órgãos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os agentes públicos referidos no artigo anterior, além das demais obrigações legais que lhes competem em decorrência do exercício dos cargos, serão solidariamente responsáveis:\nI - pelo atendimento da economicidade, da legalidade e dos demais princípios que regem a administração pública no ordenamento e na realização das despesas inerentes às suas pastas;\nII - pelo acompanhamento e fiscalização da execução dos contratos, acordos, convênios e congêneres, pertinentes às respectivas áreas de atuação;\nIII - pela realização de prestações de contas de recursos de convênios, acordos, termos de cooperação, programas e projetos vinculados aos respectivos órgãos.\nParágrafo único - A responsabilidade dos agentes de que trata o caput deste artigo compreende, inclusive, o ressarcimento e indenização ao erário e demais ônus que possam vir a ser atribuídos ao Chefe do Executivo municipal em decorrência de eventual irregularidade na realização de despesa pública por eles ordenada, em prestações de contas ou em outras ações no âmbito dos respectivos órgãos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 18 de janeiro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.119, de 18 de janeiro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2009-02008",
+   "short": "Lei 2008/2009",
+   "title": "Lei nº 2.008, de 14 de setembro de 2009",
+   "url": "https://sapl.toledo.pr.leg.br/norma/1451",
+   "first_law": "lei-2009-02008",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2009-09-16",
+     "source_url": "https://sapl.toledo.pr.leg.br/media/sapl/public/normajuridica/2009/1451/lei_g_no_2008_de_14_de_setembro_de_2009.pdf",
+     "sha256": "1fb78b5493e4e48251fd081cf42fec43879363901e6f638714f4416def2f543f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.008, de 14 de setembro de 2009 Acrescenta dispositivo ao Código Tributário do Município de Toledo.\nO POVO DO MUNICÍPIO DE TOLEDO, por seus representantes na Câmara Municipal, aprovou e o Prefeito Municipal, em seu nome, sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei acrescenta dispositivo ao Código Tributário do Município de Toledo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica acrescido ao artigo 15 da Lei nº 1.931, de 26 de maio de 2006, com as modificações procedidas pelas Leis nºs 1.939/2006, 1.948/2007, 1.972/2007, 1.987/2008 e 1.999/2009, o seguinte parágrafo:\n\"Art. 15 - ...\n...\n§ 4º - A base de cálculo adotada pela Administração Tributária para a cobrança do ITBI incidente sobre a transmissão de um bem imóvel em determinado ano, será utilizada para o lançamento e cobrança do IPTU relativo ao mesmo imóvel, a partir do ano seguinte.\n...\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO DO MUNICÍPIO DE TOLEDO, Estado do Paraná, em 14 de setembro de 2009.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.008, de 14 de setembro de 2009; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
