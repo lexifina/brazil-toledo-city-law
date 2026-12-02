@@ -1,0 +1,21 @@
+{
+ "corpus": "br/parana/toledo/acts",
+ "path": "brazil/parana/toledo/acts",
+ "acts": 444,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Toledo (SAPL)",
+ "name": "Toledo",
+ "code": "BR-PR-TOLEDO",
+ "language": "pt",
+ "coverage": "444 acts, 444 dated versions from 2009-09-16 to 2023-12-20; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2009-09-16",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal de Toledo (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
